@@ -1,0 +1,125 @@
+# Utils
+
+Essential utility functions and patterns for TypeScript/JavaScript development.
+
+![Deno](https://img.shields.io/badge/Deno-000000?logo=deno)
+![Bun](https://img.shields.io/badge/Bun-f9f1e1?logo=bun)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
+
+## Overview
+
+The Utils package provides a comprehensive collection of utility functions, decorators, and design patterns that address common development needs. From configuration management to performance optimization, these utilities are designed to enhance productivity and code quality.
+
+## Installation
+
+**Deno:**
+
+```bash
+deno add @tundralibs/utils
+```
+
+**Bun:**
+
+```bash
+bunx jsr add @tundralibs/utils
+```
+
+**Node.js:**
+
+```bash
+npx jsr add @tundralibs/utils
+```
+
+## Utilities
+
+| Utility                                            | Description                                                           | Documentation                          |
+| -------------------------------------------------- | --------------------------------------------------------------------- | -------------------------------------- |
+| [BaseError](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-BaseError.md)               | Enhanced error class with context, chaining, and code snippets        | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-BaseError.md)        |
+| [Config](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-Config.md)                     | Multi-format configuration loader with environment variable support   | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-Config.md)           |
+| [envArgs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-EnvArgs.md)                   | Environment variable and .env file loader with Docker secrets support | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-EnvArgs.md)          |
+| [Events](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-Events.md)                     | Type-safe event system with async support                             | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-Events.md)           |
+| [getFreePort](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-GetFreePort.md)           | Find available TCP ports with configurable range and exclusions       | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-GetFreePort.md)      |
+| [ipUtils](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-IpUtils.md)                   | IPv4/IPv6 validation, conversion, and range checking utilities        | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-IpUtils.md)          |
+| [isInSubnet](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-IsInSubnet.md)             | Check if IP address is within a CIDR subnet range                     | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-IsInSubnet.md)       |
+| [isPublicIP](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-IsPublicIP.md)             | Detect if IP address is publicly routable                             | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-IsPublicIP.md)       |
+| [isSubnet](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-IsSubnet.md)                 | Validate CIDR subnet notation format                                  | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-IsSubnet.md)         |
+| [memoize](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-Memoize.md)                   | Function and method memoization with TTL and async support            | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-Memoize.md)          |
+| [once](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-Once.md)                         | Function execution control for single-call enforcement                | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-Once.md)             |
+| [Options](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-Options.md)                   | Abstract base class for options and event handling                    | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-Options.md)          |
+| [privateObject](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-PrivateObject.md)       | Private data encapsulation utility                                    | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-PrivateObject.md)    |
+| [Singleton](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-Singleton.md)               | Singleton pattern decorator                                           | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-Singleton.md)        |
+| [syslog](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-Syslog.md)                     | RFC 3164 and RFC 5424 syslog parser and generator                     | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-Syslog.md)           |
+| [templatize](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-Templatize.md)             | Type-safe template string parser                                      | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-Templatize.md)       |
+| [throttle](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-Throttle.md)                 | Function throttling for rate-limiting execution                       | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-Throttle.md)         |
+| [Types](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/types/Types.md)                            | Advanced TypeScript utility types for type manipulation               | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/types/Types.md)                 |
+| [variableReplacer](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-VariableReplacer.md) | Template placeholder replacement with dot notation support            | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/utils/docs/Utils-VariableReplacer.md) |
+
+## Quick Examples
+
+### Network Utilities
+
+```typescript
+import { getFreePort, isInSubnet, isPublicIP } from '@tundralibs/utils';
+
+// Find available port for dev server
+const port = await getFreePort({ min: 3000, max: 4000 });
+
+// Check if IP is in subnet
+if (isInSubnet('192.168.1.10', '192.168.0.0/16')) {
+  console.log('IP is in private network');
+}
+
+// Detect public vs private IP
+if (isPublicIP('8.8.8.8')) {
+  console.log('Public IP detected');
+}
+```
+
+### Configuration Management
+
+```typescript
+import { loadConfig } from '@tundralibs/utils';
+
+const config = await loadConfig({ path: './config' });
+const dbHost = config.get<string>('database.host');
+```
+
+### Error Handling
+
+```typescript
+import { BaseError } from '@tundralibs/utils';
+
+class ValidationError extends BaseError<{ field: string }> {
+  // Enhanced error with context
+}
+
+throw new ValidationError('Invalid ${field}', { field: 'email' });
+```
+
+### Performance Optimization
+
+```typescript
+import { memoize, throttle } from '@tundralibs/utils';
+
+const expensiveCalc = memoize((n: number) => factorial(n), 5000);
+const handleScroll = throttle(() => updateUI(), 100);
+```
+
+### Design Patterns
+
+```typescript
+import { once, Singleton } from '@tundralibs/utils';
+
+@Singleton
+class DatabaseConnection {
+  // Ensures single instance
+}
+
+const initialize = once(() => {
+  // Runs only once
+});
+```
+
+## License
+
+MIT © TundraLibs
