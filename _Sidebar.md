@@ -4,6 +4,7 @@
 
 ### Packages
 
+- [[Ambient]]
 - [[Cacher]]
   - [[Engines|Cacher-Engines]]
   - [[Errors|Cacher-Errors]]

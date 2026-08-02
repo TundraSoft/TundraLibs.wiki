@@ -15,6 +15,7 @@ published to [JSR](https://jsr.io) under the `@tundralibs` scope.
 
 <!-- workspace:packages:start -->
 
+- **[Ambient](Ambient.md)** — Cross-runtime request-scoped context over AsyncLocalStorage — correlation/trace ids and custom fields that survive await, no threading
 - **[Cacher](Cacher.md)** — Cross-runtime caching with a unified API over Memory, Redis, and Memcached engines
 - **[compat](compat.md)** — Compatibility layer smoothing API differences across Deno, Bun, and Node.js
 - **[crypt](crypt.md)** — Cross-runtime cryptography — hashing, AES/RSA encryption, HMAC/RSA signing, JWT, OTP, key derivation, and secure random
