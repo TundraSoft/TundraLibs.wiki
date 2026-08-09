@@ -5,6 +5,8 @@
 ### Packages
 
 - [[Ambient]]
+  - [[Concepts|Ambient-Concepts]]
+  - [[Integration|Ambient-Integration]]
 - [[Cacher]]
   - [[Engines|Cacher-Engines]]
   - [[Errors|Cacher-Errors]]
