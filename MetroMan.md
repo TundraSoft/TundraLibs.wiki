@@ -267,6 +267,11 @@ scrapers reject.
 - [Histogram](MetroMan-Histogram.md) — bucketed distribution
 - [Summary](MetroMan-Summary.md) — quantile distribution with sliding window
 - [Errors](MetroMan-Errors.md) — error classes and matching strategies
+- [`@tundralibs/slogger`](Slogger.md) /
+  [`@tundralibs/tracer`](Tracer.md) — the sibling observability
+  pillars (logs / traces); event-emitting packages feed all three from the
+  same seam — see drivers'
+  [Observability](drivers.md#observability) section for the shape
 
 ## License
 
