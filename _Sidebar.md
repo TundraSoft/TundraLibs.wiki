@@ -78,4 +78,5 @@
   - [[Migration|Slogger-Migration]]
   - [[Performance|Slogger-Performance]]
   - [[Security|Slogger-Security]]
+- [[Tracer]]
 - [[utils]]
