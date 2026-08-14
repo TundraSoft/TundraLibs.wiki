@@ -59,6 +59,7 @@
   - [[Security|NORM-Security]]
 - [[OQL]]
   - [[Asserts|OQL-Asserts]]
+  - [[Errors|OQL-Errors]]
   - [[Translator|OQL-Translator]]
   - [[Types|OQL-Types]]
 - [[Pact]]
