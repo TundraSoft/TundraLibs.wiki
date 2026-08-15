@@ -18,7 +18,7 @@ Bucketed distribution of observed values.
 
 Reach for `Histogram` when you want a distribution that aggregates
 cleanly across instances (the bucket counts add). For exact quantiles
-on a single instance, use [Summary](MetroMan-Summary.md) — but those
+on a single instance, use [Summary](MetroMan-Summary) — but those
 don't aggregate.
 
 ## Quick Start
@@ -112,4 +112,4 @@ http_request_seconds_count{route="/users"} 2
 
 ---
 
-[← Back to MetroMan](MetroMan.md)
+[← Back to MetroMan](MetroMan)

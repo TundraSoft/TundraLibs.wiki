@@ -17,7 +17,7 @@ The ID package provides high-performance ID generators optimized for different s
 - ✅ **Collision resistant** - Cryptographically secure random generation
 - ✅ **URL-safe** - All IDs work in URLs without encoding
 - ✅ **Sortable options** - Timestamp-based ordering with ULID and SequenceID
-- ✅ **MongoDB-inspired** - ObjectID uses a MongoDB-style layout (not the canonical 24-char hex — see [ObjectID docs](ID-ObjectID.md))
+- ✅ **MongoDB-inspired** - ObjectID uses a MongoDB-style layout (not the canonical 24-char hex — see [ObjectID docs](ID-ObjectID))
 - ✅ **Dependency-light** - only the `@tundralibs/compat` and `@tundralibs/utils` workspace siblings, no third-party runtime deps
 - ✅ **Runtime agnostic** - Works on Deno, Bun, and Node.js
 
@@ -25,15 +25,15 @@ The ID package provides high-performance ID generators optimized for different s
 
 | Topic                                     | Description                                     |
 | ----------------------------------------- | ----------------------------------------------- |
-| [NanoID](ID-NanoID.md)               | Compact, URL-safe IDs with custom alphabets     |
-| [ObjectID](ID-ObjectID.md)           | MongoDB-inspired mixed-radix identifiers        |
-| [ULID](ID-ULID.md)                   | Sortable, timestamp-based universally unique    |
-| [CUID](ID-CUID.md)                   | Process-sortable 25-char `c`-prefixed IDs       |
-| [CUID2](ID-CUID2.md)                 | Cryptographically secure, privacy-preserving    |
-| [SequenceID](ID-SequenceID.md)       | Sequential IDs with timestamp and counter       |
-| [SimpleID](ID-SimpleID.md)           | Date-sequential, human-readable IDs             |
-| [Comparison Guide](ID-Comparison.md) | Feature comparison and use case recommendations |
-| [Performance](ID-Performance.md)     | Benchmarks and optimization tips                |
+| [NanoID](ID-NanoID)               | Compact, URL-safe IDs with custom alphabets     |
+| [ObjectID](ID-ObjectID)           | MongoDB-inspired mixed-radix identifiers        |
+| [ULID](ID-ULID)                   | Sortable, timestamp-based universally unique    |
+| [CUID](ID-CUID)                   | Process-sortable 25-char `c`-prefixed IDs       |
+| [CUID2](ID-CUID2)                 | Cryptographically secure, privacy-preserving    |
+| [SequenceID](ID-SequenceID)       | Sequential IDs with timestamp and counter       |
+| [SimpleID](ID-SimpleID)           | Date-sequential, human-readable IDs             |
+| [Comparison Guide](ID-Comparison) | Feature comparison and use case recommendations |
+| [Performance](ID-Performance)     | Benchmarks and optimization tips                |
 
 ## Installation
 
@@ -179,7 +179,7 @@ const orderId = orderGen();
 - **Sequential ordering**: SequenceID (ordered with counter)
 - **Date-sequential counters**: SimpleID (predictable, human-readable)
 
-See the [Comparison Guide](ID-Comparison.md) for detailed recommendations.
+See the [Comparison Guide](ID-Comparison) for detailed recommendations.
 
 ## License
 
@@ -187,4 +187,4 @@ MIT
 
 ---
 
-[← Back to TundraLibs](Home.md)
+[← Back to TundraLibs](Home)

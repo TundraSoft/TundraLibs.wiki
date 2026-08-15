@@ -146,7 +146,7 @@ All three are thrown as a plain `NormError`.
 `ENGINE_NOT_REGISTERED` is the one you meet on edge runtimes, where you
 deliberately import `@tundralibs/norm/core` plus a single engine module
 because the root barrel will not bundle there — see
-**[Choosing an entry point](NORM.md#choosing-an-entry-point)**.
+**[Choosing an entry point](NORM#choosing-an-entry-point)**.
 
 ## Definition and registry codes
 
@@ -324,16 +324,16 @@ well as the code when the reaction differs.
 
 ## Related documentation
 
-- **[Querying](NORM-Querying.md)** — the filters, projections, and
+- **[Querying](NORM-Querying)** — the filters, projections, and
   aggregates that raise the query-surface codes.
-- **[Scoping](NORM-Scoping.md)** — where `SCOPE_VIOLATION` comes from.
-- **[Security](NORM-Security.md)** — encryption, digests, and the
+- **[Scoping](NORM-Scoping)** — where `SCOPE_VIOLATION` comes from.
+- **[Security](NORM-Security)** — encryption, digests, and the
   `onDecryptFailure` policy behind `NormCryptoError`.
-- **[Migrations](NORM-Migrations.md)** — the `Migrator` workflow the
+- **[Migrations](NORM-Migrations)** — the `Migrator` workflow the
   migration codes police.
-- **[Schema definition](NORM-Schema.md)** — the declarations validated
+- **[Schema definition](NORM-Schema)** — the declarations validated
   into `NormDefinitionError`.
 
 ---
 
-[← Back to NORM](NORM.md)
+[← Back to NORM](NORM)

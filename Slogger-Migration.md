@@ -616,11 +616,11 @@ level: isProduction ? SyslogSeverities.INFO : SyslogSeverities.DEBUG;
 
 ## Related Documentation
 
-- [Configuration](Slogger-Configuration.md) - Complete configuration guide
-- [Examples](Slogger-Examples.md) - Usage examples
-- [Handlers](Slogger-Handlers.md) - Handler details
-- [Formatters](Slogger-Formatters.md) - Formatter details
+- [Configuration](Slogger-Configuration) - Complete configuration guide
+- [Examples](Slogger-Examples) - Usage examples
+- [Handlers](Slogger-Handlers) - Handler details
+- [Formatters](Slogger-Formatters) - Formatter details
 
 ---
 
-[← Back to Slogger](Slogger.md)
+[← Back to Slogger](Slogger)

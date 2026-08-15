@@ -378,7 +378,7 @@ built-in list covering the password family (`password`, `passwd`,
 `cardNumber`).
 
 **The full list lives in one place:
-[Security → Default Sensitive Fields](Slogger-Security.md#default-sensitive-fields).**
+[Security → Default Sensitive Fields](Slogger-Security#default-sensitive-fields).**
 It is not repeated here — a list maintained in two documents drifts, and
 a stale copy of a security default is worse than no copy, because it
 tells you a field is redacted when it is not.
@@ -402,7 +402,7 @@ real secret `*Token`/`*Key` compounds (`authToken`, `accessToken`,
 default fields instead, and are themselves head-anchored (so `authToken`
 masks `session_auth_token`/`authtoken` but `androidToken`/`pageToken`
 stay visible). See
-[Security → Matching Semantics](Slogger-Security.md#matching-semantics)
+[Security → Matching Semantics](Slogger-Security#matching-semantics)
 for the full contract.
 
 Masking a field name is not the same as masking a value inside the
@@ -790,11 +790,11 @@ const logger = new Slogger({
 
 ## Related Documentation
 
-- [Handlers](Slogger-Handlers.md) - Available log handlers
-- [Configuration](Slogger-Configuration.md) - Complete configuration guide
-- [Security](Slogger-Security.md) - Security best practices
-- [Examples](Slogger-Examples.md) - More usage examples
+- [Handlers](Slogger-Handlers) - Available log handlers
+- [Configuration](Slogger-Configuration) - Complete configuration guide
+- [Security](Slogger-Security) - Security best practices
+- [Examples](Slogger-Examples) - More usage examples
 
 ---
 
-[← Back to Slogger](Slogger.md)
+[← Back to Slogger](Slogger)

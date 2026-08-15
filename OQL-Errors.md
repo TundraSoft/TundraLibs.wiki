@@ -31,7 +31,7 @@ OQL validates a query in three passes, and only the last one produces an
 The types validate a query's **shape**; `assertQuery` validates the rules that
 span sibling properties (a `having` key naming a declared aggregate, every
 referenced column appearing in `columns`) — see
-[the shape-vs-scoping note in the type docs](OQL-Types.md). Those
+[the shape-vs-scoping note in the type docs](OQL-Types). Those
 asserts throw plain `TypeError`s, **not** `OqlError`s. Nothing in
 `packages/oql/asserts` ever throws an `OqlError`; every code below is raised
 from `packages/oql/translator` while SQL (or a Mongo pipeline) is being
@@ -461,15 +461,15 @@ JSON.stringify(err); // log-friendly structured payload (via toJSON)
 
 ## Related
 
-- [Types](OQL-Types.md) — the shape layer, and the shape-vs-scoping
+- [Types](OQL-Types) — the shape layer, and the shape-vs-scoping
   split these errors sit on the far side of.
-- [Asserts](OQL-Asserts.md) — the runtime validators that catch
+- [Asserts](OQL-Asserts) — the runtime validators that catch
   most of these conditions first, throwing `TypeError`.
-- [Translator](OQL-Translator.md) — the layer every code on
+- [Translator](OQL-Translator) — the layer every code on
   this page is thrown from.
 - [Compatibility](https://github.com/TundraSoft/TundraLibs/blob/main/packages/oql/docs/Compatibility.md) — per-dialect feature support;
   the reference for `DIALECT_UNSUPPORTED`.
 
 ---
 
-[← Back to OQL](OQL.md)
+[← Back to OQL](OQL)

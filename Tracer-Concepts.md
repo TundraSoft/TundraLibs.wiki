@@ -29,7 +29,7 @@ checkout ───────────────────────�
 
 Every span carries a `SpanContext`: the `traceId` it belongs to, its
 own `spanId`, and the sampling flag. That triple is the _only_ thing that has to
-travel between processes — see [Tracer-Propagation](Tracer-Propagation.md).
+travel between processes — see [Tracer-Propagation](Tracer-Propagation).
 
 The distinction that matters when reading a trace: a **child span** measures a
 duration, whereas an **event** marks an instant. Use a child span for "this took
@@ -77,7 +77,7 @@ async function charge(parentSpan: Span) {
 ```
 
 Tracer keeps the **active span** in an
-[`ambient`](Ambient.md) async context instead. `startSpan` reads it
+[`ambient`](Ambient) async context instead. `startSpan` reads it
 and parents itself automatically:
 
 ```typescript
@@ -136,7 +136,7 @@ every caller, so nesting behaves identically to a store built at import time.
 Reach for `startActiveSpan` by default. `startSpan` is for the case where a
 span's lifetime genuinely does not match a function call — a span you open in
 one callback and close in another (see the Express recipe in
-[RECIPES.md](Tracer-Recipes.md), where the response event ends the span).
+[RECIPES.md](Tracer-Recipes), where the response event ends the span).
 
 `startActiveSpan` handles async callbacks correctly: it keeps the span open
 until the returned promise settles, so the duration covers the real work rather

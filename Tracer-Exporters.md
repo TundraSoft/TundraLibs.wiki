@@ -44,7 +44,7 @@ Two rules an implementation must honour:
 | ----------------- | ---------------------------------------------------------------------------------------------- |
 | `ConsoleExporter` | local development — one readable line per span, or `{ json: true }` for newline-delimited JSON |
 | `MemoryExporter`  | tests — buffers spans, with `spans`, `find(name)` and `reset()`                                |
-| `OTLPExporter`    | real backends — see [Tracer-OTLP](Tracer-OTLP.md)                                              |
+| `OTLPExporter`    | real backends — see [Tracer-OTLP](Tracer-OTLP)                                              |
 
 `MemoryExporter` is what makes tracing assertable:
 

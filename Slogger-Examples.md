@@ -679,12 +679,12 @@ recordMetric('response_time_ms', 45, { endpoint: '/api/users' });
 
 ## Related Documentation
 
-- [Configuration](Slogger-Configuration.md) - Configuration guide
-- [Handlers](Slogger-Handlers.md) - Handler details
-- [Formatters](Slogger-Formatters.md) - Formatter details
-- [Performance](Slogger-Performance.md) - Performance tuning
-- [Security](Slogger-Security.md) - Security best practices
+- [Configuration](Slogger-Configuration) - Configuration guide
+- [Handlers](Slogger-Handlers) - Handler details
+- [Formatters](Slogger-Formatters) - Formatter details
+- [Performance](Slogger-Performance) - Performance tuning
+- [Security](Slogger-Security) - Security best practices
 
 ---
 
-[← Back to Slogger](Slogger.md)
+[← Back to Slogger](Slogger)

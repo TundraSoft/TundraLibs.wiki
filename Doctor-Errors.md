@@ -207,4 +207,4 @@ these in its happy path, but you can provoke each one by:
 
 ---
 
-[← Back to Doctor](Doctor.md)
+[← Back to Doctor](Doctor)

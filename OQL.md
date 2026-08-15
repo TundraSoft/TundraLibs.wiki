@@ -24,10 +24,10 @@ OQL provides a comprehensive type system for defining database queries that can 
 
 | Module                                     | Description                                         | Documentation                        |
 | ------------------------------------------ | --------------------------------------------------- | ------------------------------------ |
-| [Types](OQL-Types.md)                | Query type definitions and interfaces               | [Docs](OQL-Types.md)           |
-| [Asserts](OQL-Asserts.md)          | Runtime query validators                            | [Docs](OQL-Asserts.md)       |
-| [Translator](OQL-Translator.md) | SQL/NoSQL query translators                         | [Docs](OQL-Translator.md) |
-| [Errors](OQL-Errors.md)             | Error types (`OqlError`, `DialectUnsupportedError`) | [Docs](OQL-Errors.md)         |
+| [Types](OQL-Types)                | Query type definitions and interfaces               | [Docs](OQL-Types)           |
+| [Asserts](OQL-Asserts)          | Runtime query validators                            | [Docs](OQL-Asserts)       |
+| [Translator](OQL-Translator) | SQL/NoSQL query translators                         | [Docs](OQL-Translator) |
+| [Errors](OQL-Errors)             | Error types (`OqlError`, `DialectUnsupportedError`) | [Docs](OQL-Errors)         |
 
 ## Installation
 
@@ -651,10 +651,10 @@ const query: Query<'UPSERT', User> = {
 
 ## Documentation
 
-- [Type System](OQL-Types.md) - Complete type definitions
-- [Validators](OQL-Asserts.md) - Runtime validation
-- [Translators](OQL-Translator.md) - SQL/NoSQL translation
-- [Errors](OQL-Errors.md) - Error classes and stable error codes
+- [Type System](OQL-Types) - Complete type definitions
+- [Validators](OQL-Asserts) - Runtime validation
+- [Translators](OQL-Translator) - SQL/NoSQL translation
+- [Errors](OQL-Errors) - Error classes and stable error codes
 - [Compatibility](https://github.com/TundraSoft/TundraLibs/blob/main/packages/oql/docs/Compatibility.md) - Database compatibility matrix
 
 ## Performance

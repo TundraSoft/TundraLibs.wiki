@@ -24,11 +24,11 @@ there is no scrape endpoint or HTTP server bundled in.
 | Module      | Description                                              | Documentation                                    |
 | ----------- | -------------------------------------------------------- | ------------------------------------------------ |
 | `MetroMan`  | Registry — create, store, and bulk-collect metrics       | This page                                        |
-| `Counter`   | Monotonic counter (values only increase)                 | [MetroMan-Counter](MetroMan-Counter.md)     |
-| `Gauge`     | Up/down value (set, inc, dec)                            | [MetroMan-Gauge](MetroMan-Gauge.md)         |
-| `Histogram` | Bucketed distribution                                    | [MetroMan-Histogram](MetroMan-Histogram.md) |
-| `Summary`   | Quantile-based distribution over a sliding window        | [MetroMan-Summary](MetroMan-Summary.md)     |
-| `./errors`  | `MetroManError` plus `InvalidMetricOptionsError` etc.    | [MetroMan-Errors](MetroMan-Errors.md)     |
+| `Counter`   | Monotonic counter (values only increase)                 | [MetroMan-Counter](MetroMan-Counter)     |
+| `Gauge`     | Up/down value (set, inc, dec)                            | [MetroMan-Gauge](MetroMan-Gauge)         |
+| `Histogram` | Bucketed distribution                                    | [MetroMan-Histogram](MetroMan-Histogram) |
+| `Summary`   | Quantile-based distribution over a sliding window        | [MetroMan-Summary](MetroMan-Summary)     |
+| `./errors`  | `MetroManError` plus `InvalidMetricOptionsError` etc.    | [MetroMan-Errors](MetroMan-Errors)     |
 | `./types`   | `MetricOptions`, `MetricOutput`, per-metric option types | —                                                |
 
 ## Installation
@@ -175,20 +175,20 @@ Construct an empty registry.
 
 ### `counter(options) → Counter`
 
-Create a [Counter](MetroMan-Counter.md) and register it under
+Create a [Counter](MetroMan-Counter) and register it under
 `options.name`.
 
 ### `gauge(options) → Gauge`
 
-Create a [Gauge](MetroMan-Gauge.md) and register it.
+Create a [Gauge](MetroMan-Gauge) and register it.
 
 ### `histogram(options) → Histogram`
 
-Create a [Histogram](MetroMan-Histogram.md) and register it.
+Create a [Histogram](MetroMan-Histogram) and register it.
 
 ### `summary(options) → Summary`
 
-Create a [Summary](MetroMan-Summary.md) and register it.
+Create a [Summary](MetroMan-Summary) and register it.
 
 ### `register(...instances) → void`
 
@@ -266,16 +266,16 @@ scrapers reject.
 
 ## Related Documentation
 
-- [Counter](MetroMan-Counter.md) — monotonic counter
-- [Gauge](MetroMan-Gauge.md) — up/down value
-- [Histogram](MetroMan-Histogram.md) — bucketed distribution
-- [Summary](MetroMan-Summary.md) — quantile distribution with sliding window
-- [Errors](MetroMan-Errors.md) — error classes and matching strategies
-- [`@tundralibs/slogger`](Slogger.md) /
-  [`@tundralibs/tracer`](Tracer.md) — the sibling observability
+- [Counter](MetroMan-Counter) — monotonic counter
+- [Gauge](MetroMan-Gauge) — up/down value
+- [Histogram](MetroMan-Histogram) — bucketed distribution
+- [Summary](MetroMan-Summary) — quantile distribution with sliding window
+- [Errors](MetroMan-Errors) — error classes and matching strategies
+- [`@tundralibs/slogger`](Slogger) /
+  [`@tundralibs/tracer`](Tracer) — the sibling observability
   pillars (logs / traces); event-emitting packages feed all three from the
   same seam — see drivers'
-  [Observability](drivers.md#observability) section for the shape
+  [Observability](drivers#observability) section for the shape
 
 ## License
 

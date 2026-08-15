@@ -31,7 +31,7 @@ traceparent: 00-4bf92f3577b34da6a3ce929d0e0e4736-00f067aa0ba902b7-01
 - **trace-id** — the whole trace. Reused by every service in it.
 - **span-id** — the _caller's_ span, which becomes the callee's parent.
 - **flags** — bit 0 is the sampled flag; see
-  [Tracer-Sampling](Tracer-Sampling.md).
+  [Tracer-Sampling](Tracer-Sampling).
 
 All hex is lowercase, and neither id may be all-zero. Both rules are enforced on
 parse and on generation.
@@ -151,7 +151,7 @@ usable trace id and span id instead of being rejected.
   [ROADMAP.md](https://github.com/TundraSoft/TundraLibs/blob/main/packages/tracer/ROADMAP.md).
 - **`tracestate`** — vendor-specific trace metadata. Not implemented.
 - **Application context** — a user id, tenant, or correlation id is
-  [`ambient`](Ambient.md)'s job in-process, and yours to put on the
+  [`ambient`](Ambient)'s job in-process, and yours to put on the
   wire if you want it there.
 
 Tracer propagates trace identity, and nothing else.

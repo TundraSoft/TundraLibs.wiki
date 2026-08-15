@@ -649,12 +649,12 @@ console.timeEnd('Generate 1M IDs');
 
 ## Related Documentation
 
-- [ID Generator Overview](ID.md) - Main documentation for all ID generators
-- [NanoID](ID-NanoID.md) - URL-safe string IDs
-- [ObjectID](ID-ObjectID.md) - MongoDB-compatible IDs
-- [ULID](ID-ULID.md) - Lexicographically sortable IDs
-- [SimpleID](ID-SimpleID.md) - Minimal unique IDs
+- [ID Generator Overview](ID) - Main documentation for all ID generators
+- [NanoID](ID-NanoID) - URL-safe string IDs
+- [ObjectID](ID-ObjectID) - MongoDB-compatible IDs
+- [ULID](ID-ULID) - Lexicographically sortable IDs
+- [SimpleID](ID-SimpleID) - Minimal unique IDs
 
 ---
 
-**[⬅ Back to ID Documentation](ID.md)**
+**[⬅ Back to ID Documentation](ID)**

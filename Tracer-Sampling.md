@@ -161,4 +161,4 @@ is explicitly out of scope here.
 
 The standard arrangement: sample everything at the SDK (`alwaysOnSampler`), send
 it to an OTel Collector, and configure the tail-sampling processor there. See
-[Tracer-OTLP](Tracer-OTLP.md) for pointing tracer at a collector.
+[Tracer-OTLP](Tracer-OTLP) for pointing tracer at a collector.

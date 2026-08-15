@@ -45,7 +45,7 @@ sets a `vendor` identifier and exposes domain methods (e.g. `getUser`,
 - emits lifecycle events (`call`, `authFailure`, `rateLimit`, …);
 - maps failures onto typed errors.
 
-Requests run over [`@tundralibs/compat`](compat.md)'s runtime-aware
+Requests run over [`@tundralibs/compat`](compat)'s runtime-aware
 `fetch`, so the same client works on Deno, Bun, and Node — including its Unix
 socket and TLS client-auth extensions where the runtime supports them.
 
@@ -520,7 +520,7 @@ const api = new GitHubAPI(token, {
 const res = await api.getUser('octocat'); // traced + propagated, nothing new here
 ```
 
-**`witness`** — the suite's [Witness convention](NORM.md#tracing-witness)
+**`witness`** — the suite's [Witness convention](NORM#tracing-witness)
 (shared shape with norm): every request runs through the hook with a
 span-style name (`restler.github GET`) and low-cardinality attributes
 (vendor, method, raw path — never the resolved URL or query string, which
@@ -544,14 +544,14 @@ headerProvider: () => ({
 
 **Correlated logs.** Event listeners fire inside the calling request's async
 context, so a logger wired with a `contextProvider`
-([ambient](Ambient.md) request bag, trace identity via
+([ambient](Ambient) request bag, trace identity via
 `tracer.logContext`) stamps correlation ids on every line a listener emits —
 no argument threading. See
-[Slogger-Correlation](Slogger-Correlation.md).
+[Slogger-Correlation](Slogger-Correlation).
 
 For the raw-`fetch` shape these hooks replace — or clients not built on
 RESTler — see
-[Outbound: propagating the trace](Tracer-Recipes.md#outbound-propagating-the-trace).
+[Outbound: propagating the trace](Tracer-Recipes#outbound-propagating-the-trace).
 
 ## Vendor Response Handling
 

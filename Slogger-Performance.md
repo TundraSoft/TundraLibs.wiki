@@ -611,10 +611,10 @@ console.log(`Average latency: ${(duration / iterations).toFixed(3)}ms`);
 
 ## Related Documentation
 
-- [Configuration](Slogger-Configuration.md) - Configuration guide
-- [Handlers](Slogger-Handlers.md) - Handler details
-- [Examples](Slogger-Examples.md) - Usage examples
+- [Configuration](Slogger-Configuration) - Configuration guide
+- [Handlers](Slogger-Handlers) - Handler details
+- [Examples](Slogger-Examples) - Usage examples
 
 ---
 
-[← Back to Slogger](Slogger.md)
+[← Back to Slogger](Slogger)

@@ -271,4 +271,4 @@ joined. Scoping and views are complementary, not competing.
 
 ---
 
-[← Back to NORM](NORM.md)
+[← Back to NORM](NORM)

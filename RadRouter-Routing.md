@@ -65,7 +65,7 @@ router.find('GET', '/USERS/PROFILE'); // matches
 
 There's a small per-lookup throughput cost for the case-insensitive
 path; the default is the fast path. Measured: ~26% throughput drop on
-the same workload (see [Performance](RadRouter-Performance.md)).
+the same workload (see [Performance](RadRouter-Performance)).
 
 Folding covers ASCII **and** non-ASCII uppercase whose lowercase stays a
 single UTF-16 unit (`Ü` ↔ `ü`, `É` ↔ `é`, and — via `String.prototype
@@ -118,4 +118,4 @@ ambiguous registrations can't slip through.
 
 ---
 
-[← Back to RadRouter](RadRouter.md)
+[← Back to RadRouter](RadRouter)

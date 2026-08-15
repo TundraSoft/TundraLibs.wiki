@@ -2,7 +2,7 @@
 
 Distributed tracing that shows where a request actually spent its time —
 across functions, and across services. Completes the observability triad with
-[Slogger](Slogger.md) (logs) and [MetroMan](MetroMan.md)
+[Slogger](Slogger) (logs) and [MetroMan](MetroMan)
 (metrics).
 
 ![Deno](https://img.shields.io/badge/Deno-000000?logo=deno)
@@ -22,7 +22,7 @@ checkout ───────────────────────�
 
 Each box is a **span**. Spans nest **automatically** — a span opened inside
 another becomes its child at any call depth and across every `await` — because
-the active span lives in an [ambient](Ambient.md) async context
+the active span lives in an [ambient](Ambient) async context
 instead of being threaded through function signatures. W3C `traceparent`
 propagation carries the trace across process boundaries.
 
@@ -210,7 +210,7 @@ async function tracing(ctx: Ctx, next: () => Promise<void>) {
 }
 ```
 
-See [Recipes](Tracer-Recipes.md) for ready-made adapters — Hono, Express,
+See [Recipes](Tracer-Recipes) for ready-made adapters — Hono, Express,
 Fastify, Koa, NestJS, Oak, h3, SvelteKit, Next.js, Lambda and Workers.
 
 ### 6. Ship spans to a collector (OTLP)
@@ -289,17 +289,17 @@ new Tracer({ serviceName: 'orders', idGenerator: myGenerator });
 
 ## Documentation
 
-- [Concepts](Tracer-Concepts.md) - Spans, the lifecycle, and why nesting is
+- [Concepts](Tracer-Concepts) - Spans, the lifecycle, and why nesting is
   automatic
-- [Propagation](Tracer-Propagation.md) - W3C Trace Context across service
+- [Propagation](Tracer-Propagation) - W3C Trace Context across service
   boundaries
-- [Sampling](Tracer-Sampling.md) - Head-based sampling and why children
+- [Sampling](Tracer-Sampling) - Head-based sampling and why children
   never re-sample
-- [Exporters](Tracer-Exporters.md) - The exporter contract, batching, and
+- [Exporters](Tracer-Exporters) - The exporter contract, batching, and
   writing your own
-- [OTLP](Tracer-OTLP.md) - Shipping to a real backend, and the encodings
+- [OTLP](Tracer-OTLP) - Shipping to a real backend, and the encodings
   that decide whether spans arrive
-- [Recipes](Tracer-Recipes.md) - Framework adapters for 12 runtimes and
+- [Recipes](Tracer-Recipes) - Framework adapters for 12 runtimes and
   frameworks
 - [Roadmap](https://github.com/TundraSoft/TundraLibs/blob/main/packages/tracer/ROADMAP.md) - What is deliberately not built yet
 

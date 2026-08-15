@@ -155,5 +155,5 @@ whatever a backend wants, so implementing them here would duplicate the
 collector for no gain.
 
 Tracer exports **spans** only. Metrics belong to
-[`metro-man`](MetroMan.md) and logs to
-[`slogger`](Slogger.md).
+[`metro-man`](MetroMan) and logs to
+[`slogger`](Slogger).

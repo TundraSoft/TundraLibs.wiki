@@ -33,9 +33,9 @@ imports only `@tundralibs/utils` (base error and event classes);
 | Module     | Description                                             | Documentation                                            |
 | ---------- | ------------------------------------------------------- | -------------------------------------------------------- |
 | `Cronus`   | The scheduler — jobs, ticker, events, run-now           | This page                                                |
-| Schedules  | Cron expression syntax and matching semantics           | [Cronus-Schedule-Syntax](Cronus-Schedule-Syntax.md) |
-| Jobs       | Job lifecycle, overlap prevention, events               | [Cronus-Jobs](Cronus-Jobs.md)                       |
-| `./errors` | `CronusError` plus `InvalidScheduleError` etc.          | [Cronus-Errors](Cronus-Errors.md)                 |
+| Schedules  | Cron expression syntax and matching semantics           | [Cronus-Schedule-Syntax](Cronus-Schedule-Syntax) |
+| Jobs       | Job lifecycle, overlap prevention, events               | [Cronus-Jobs](Cronus-Jobs)                       |
+| `./errors` | `CronusError` plus `InvalidScheduleError` etc.          | [Cronus-Errors](Cronus-Errors)                 |
 | `./types`  | `CronusJobInfo`, `CronusRunContext`, `ParsedSchedule` … | —                                                        |
 
 ## Installation
@@ -107,11 +107,11 @@ const cron = new Cronus({ unref: true });
 
 ## Related Documentation
 
-- [Cronus-Schedule-Syntax](Cronus-Schedule-Syntax.md) - Cron
+- [Cronus-Schedule-Syntax](Cronus-Schedule-Syntax) - Cron
   expression fields, names, steps, and POSIX matching semantics
-- [Cronus-Jobs](Cronus-Jobs.md) - Job lifecycle, overlap
+- [Cronus-Jobs](Cronus-Jobs) - Job lifecycle, overlap
   prevention, run-once/run-now, and the event surface
-- [Cronus-Errors](Cronus-Errors.md) - The typed error hierarchy
+- [Cronus-Errors](Cronus-Errors) - The typed error hierarchy
 
 ## License
 

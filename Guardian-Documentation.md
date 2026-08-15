@@ -247,4 +247,4 @@ For consumers that want the strict-typeof JSON Schema behaviour while Guardian a
 
 ---
 
-[← Back to Guardian](Guardian.md)
+[← Back to Guardian](Guardian)

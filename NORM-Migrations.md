@@ -723,13 +723,13 @@ context.
 
 ## Related documentation
 
-- [Schema definition](NORM-Schema.md) — columns, entities, relations,
+- [Schema definition](NORM-Schema) — columns, entities, relations,
   `renamedFrom`, and the crypto markers migrations diff on.
-- [Security](NORM-Security.md) — encryption and digest siblings, whose
+- [Security](NORM-Security) — encryption and digest siblings, whose
   flips drive the rebuild engine.
-- [Querying](NORM-Querying.md) — the typed read/write surface the
+- [Querying](NORM-Querying) — the typed read/write surface the
   migrated schema serves.
 
 ---
 
-[← Back to NORM](NORM.md)
+[← Back to NORM](NORM)

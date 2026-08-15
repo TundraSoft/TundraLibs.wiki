@@ -27,10 +27,10 @@ array.
 - The consumer's TypeScript config must have
   `emitDecoratorMetadata: true` — otherwise `design:type` will be
   `undefined` and `@Dose` throws
-  [`MissingDesignTypeError`](Doctor-Errors.md#missingdesigntypeerror).
+  [`MissingDesignTypeError`](Doctor-Errors#missingdesigntypeerror).
 - `reflect-metadata` must be imported once at the entry point —
   otherwise `@Dose` throws
-  [`MissingMetadataError`](Doctor-Errors.md#missingmetadataerror).
+  [`MissingMetadataError`](Doctor-Errors#missingmetadataerror).
 
 ## Example
 
@@ -46,9 +46,9 @@ class UserHandler {
 
 ## Throws
 
-- [`MissingMetadataError`](Doctor-Errors.md#missingmetadataerror)
+- [`MissingMetadataError`](Doctor-Errors#missingmetadataerror)
   — when `reflect-metadata` is unavailable.
-- [`MissingDesignTypeError`](Doctor-Errors.md#missingdesigntypeerror)
+- [`MissingDesignTypeError`](Doctor-Errors#missingdesigntypeerror)
   — when `emitDecoratorMetadata` isn't enabled.
 
 ## See in context
@@ -61,4 +61,4 @@ class that's wired up via `Doctor.resolve` instead of `@Inoculate`.
 
 ---
 
-[← Back to Doctor](Doctor.md)
+[← Back to Doctor](Doctor)

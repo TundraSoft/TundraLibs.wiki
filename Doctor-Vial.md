@@ -62,9 +62,9 @@ The operation-scope fallback applies to the factory's **return value
 only**. An `@Inoculate`d **collaborator** the factory builds but does not
 return keeps its own decoration scope and never inherits the operation
 scope — with a SCOPED `@Dose` and no scope of its own it throws
-[`ScopeRequiredError`](Doctor-Errors.md#scoperequirederror),
+[`ScopeRequiredError`](Doctor-Errors#scoperequirederror),
 exactly as it would outside a factory. See
-[Returning an `@Inoculate`d instance from a factory](Doctor-Inoculate.md#returning-an-inoculated-instance-from-a-vial-factory).
+[Returning an `@Inoculate`d instance from a factory](Doctor-Inoculate#returning-an-inoculated-instance-from-a-vial-factory).
 
 ## Example
 
@@ -87,7 +87,7 @@ class RequestId {
 
 ## Throws
 
-- [`DuplicateVialError`](Doctor-Errors.md#duplicatevialerror)
+- [`DuplicateVialError`](Doctor-Errors#duplicatevialerror)
   — when the same class is registered twice.
 
 ## See in context
@@ -107,4 +107,4 @@ plus the factory hook:
 
 ---
 
-[← Back to Doctor](Doctor.md)
+[← Back to Doctor](Doctor)

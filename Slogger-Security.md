@@ -868,10 +868,10 @@ const hipaaLogger = new Slogger({
 
 ## Related Documentation
 
-- [Formatters](Slogger-Formatters.md) - Masking formatter details
-- [Configuration](Slogger-Configuration.md) - Configuration guide
-- [Examples](Slogger-Examples.md) - Usage examples
+- [Formatters](Slogger-Formatters) - Masking formatter details
+- [Configuration](Slogger-Configuration) - Configuration guide
+- [Examples](Slogger-Examples) - Usage examples
 
 ---
 
-[← Back to Slogger](Slogger.md)
+[← Back to Slogger](Slogger)

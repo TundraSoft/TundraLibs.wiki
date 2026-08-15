@@ -289,11 +289,11 @@ pact.on('verifyFailed', (error, token) => {
 
 ## Related
 
-- [Authorization](Pact-Authorization.md) — permission bitmasks, the module
+- [Authorization](Pact-Authorization) — permission bitmasks, the module
   catalog, and `assert` (the source of `PactDeniedError`).
-- [Tokens](Pact-Tokens.md) — JWT issue/verify/refresh, the `isRevoked` seam,
+- [Tokens](Pact-Tokens) — JWT issue/verify/refresh, the `isRevoked` seam,
   and where `PactTokenError` and crypt's `JWTError` come from.
 
 ---
 
-[← Back to Pact](Pact.md)
+[← Back to Pact](Pact)

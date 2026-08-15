@@ -12,9 +12,9 @@ The `@tundralibs/cacher/engines` module re-exports all built-in cache engine cla
 
 | Engine                                       | Identifier    | External dependency | Description                        |
 | -------------------------------------------- | ------------- | ------------------- | ---------------------------------- |
-| [`MemoryCacher`](Cacher-Memory.md)    | `'MEMORY'`    | None                | In-process memory cache            |
-| [`RedisCacher`](Cacher-Redis.md)       | `'REDIS'`     | Redis server        | Redis-backed distributed cache     |
-| [`MemCacher`](Cacher-Memcached.md) | `'MEMCACHED'` | Memcached server    | Memcached-backed distributed cache |
+| [`MemoryCacher`](Cacher-Memory)    | `'MEMORY'`    | None                | In-process memory cache            |
+| [`RedisCacher`](Cacher-Redis)       | `'REDIS'`     | Redis server        | Redis-backed distributed cache     |
+| [`MemCacher`](Cacher-Memcached) | `'MEMCACHED'` | Memcached server    | Memcached-backed distributed cache |
 
 ## Installation
 
@@ -80,7 +80,7 @@ const memcachedCache = new MemCacher('objects', {
 
 ## Common API
 
-All engines extend [`AbstractEngine`](Cacher.md#custom-engine) and share this interface:
+All engines extend [`AbstractEngine`](Cacher#custom-engine) and share this interface:
 
 ### `set<T>(key, value, options?)`
 
@@ -188,10 +188,10 @@ await cache.finalize();
 
 ## Detailed Documentation
 
-- [MemoryCacher](Cacher-Memory.md) — In-process cache, no dependencies
-- [RedisCacher](Cacher-Redis.md) — Redis-backed cache with TLS support
-- [MemCacher](Cacher-Memcached.md) — Memcached-backed cache with TLS support
+- [MemoryCacher](Cacher-Memory) — In-process cache, no dependencies
+- [RedisCacher](Cacher-Redis) — Redis-backed cache with TLS support
+- [MemCacher](Cacher-Memcached) — Memcached-backed cache with TLS support
 
 ---
 
-[← Back to Cacher](Cacher.md)
+[← Back to Cacher](Cacher)

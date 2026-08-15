@@ -545,11 +545,11 @@ const logger = new Slogger({
 
 ## Related Documentation
 
-- [Formatters](Slogger-Formatters.md) - Available log formatters
-- [Configuration](Slogger-Configuration.md) - Complete configuration guide
-- [Performance](Slogger-Performance.md) - Performance tuning
-- [Examples](Slogger-Examples.md) - More usage examples
+- [Formatters](Slogger-Formatters) - Available log formatters
+- [Configuration](Slogger-Configuration) - Complete configuration guide
+- [Performance](Slogger-Performance) - Performance tuning
+- [Examples](Slogger-Examples) - More usage examples
 
 ---
 
-[← Back to Slogger](Slogger.md)
+[← Back to Slogger](Slogger)

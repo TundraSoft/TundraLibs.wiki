@@ -839,9 +839,9 @@ const complexFilter: QueryFilter<User> = {
 
 ## Related Documentation
 
-- [Validators](OQL-Asserts.md) - Runtime validation functions
-- [Translators](OQL-Translator.md) - SQL/NoSQL translation
+- [Validators](OQL-Asserts) - Runtime validation functions
+- [Translators](OQL-Translator) - SQL/NoSQL translation
 
 ---
 
-[← Back to OQL](OQL.md)
+[← Back to OQL](OQL)

@@ -638,11 +638,11 @@ logger.registerHandler(fileHandler);
 
 ## Related Documentation
 
-- [Handlers](Slogger-Handlers.md) - Handler details
-- [Formatters](Slogger-Formatters.md) - Formatter details
-- [Examples](Slogger-Examples.md) - Usage examples
-- [Performance](Slogger-Performance.md) - Performance tuning
+- [Handlers](Slogger-Handlers) - Handler details
+- [Formatters](Slogger-Formatters) - Formatter details
+- [Examples](Slogger-Examples) - Usage examples
+- [Performance](Slogger-Performance) - Performance tuning
 
 ---
 
-[← Back to Slogger](Slogger.md)
+[← Back to Slogger](Slogger)

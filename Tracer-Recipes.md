@@ -523,7 +523,7 @@ router.use(tracing);
 Open a `CLIENT` span and inject `traceparent`, so the callee joins this trace
 rather than starting its own.
 
-For API clients built on [`@tundralibs/restler`](RESTler.md)
+For API clients built on [`@tundralibs/restler`](RESTler)
 (≥ 1.1) this is wiring, not code — restler's two hooks compose through the
 ambient store with no coupling in either direction:
 

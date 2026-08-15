@@ -1548,13 +1548,13 @@ class MetricsCollector {
 
 ## Footer
 
-**[← Back to ID Package Documentation](ID.md)**
+**[← Back to ID Package Documentation](ID)**
 
 ---
 
 **Related Documentation:**
 
-- [Main ID Documentation](ID.md) - Complete API reference
+- [Main ID Documentation](ID) - Complete API reference
 
 **Additional Resources:**
 

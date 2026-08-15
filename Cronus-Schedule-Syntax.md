@@ -45,7 +45,7 @@ deliberately out of scope:
 | names   | month/day names, case-insensitive | `0 0 * JAN mon-fri`             |
 
 Malformed fields throw
-[InvalidScheduleError](Cronus-Errors.md) at parse time —
+[InvalidScheduleError](Cronus-Errors) at parse time —
 out-of-range values, zero steps (`*/0`), steps wider than their span
 (`*/60` in minutes), reversed (`5-1`) or half-open (`-5`, `5-`)
 ranges, and unknown names are all rejected loudly rather than
@@ -161,10 +161,10 @@ above for one-off checks without importing the engine functions.
 
 ## Related Documentation
 
-- [Cronus-Jobs](Cronus-Jobs.md) - How schedules drive job runs
-- [Cronus-Errors](Cronus-Errors.md) - `InvalidScheduleError`
+- [Cronus-Jobs](Cronus-Jobs) - How schedules drive job runs
+- [Cronus-Errors](Cronus-Errors) - `InvalidScheduleError`
   context shape
 
 ---
 
-[← Back to Cronus](Cronus.md)
+[← Back to Cronus](Cronus)

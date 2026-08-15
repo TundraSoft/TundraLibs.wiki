@@ -324,11 +324,11 @@ try {
 
 ## Related
 
-- [Authorization](Pact-Authorization.md) — the bitmask permission model and
+- [Authorization](Pact-Authorization) — the bitmask permission model and
   the `can`/`assert` checks that grants feed into.
-- [Tokens](Pact-Tokens.md) — issuing and verifying JWTs, where serialized
+- [Tokens](Pact-Tokens) — issuing and verifying JWTs, where serialized
   grants are typically embedded.
 
 ---
 
-[← Back to Pact](Pact.md)
+[← Back to Pact](Pact)

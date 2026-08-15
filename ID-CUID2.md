@@ -20,7 +20,7 @@ length, lowercase-alphanumeric, **not** time-sortable by design.
 
 ## Overview
 
-CUID2 is the cryptographically secure successor to [CUID](ID-CUID.md).
+CUID2 is the cryptographically secure successor to [CUID](ID-CUID).
 Every character is drawn from `crypto.getRandomValues`, the format
 deliberately omits a timestamp segment (so the minting time can't be
 reconstructed), and the length is configurable to match your collision-
@@ -164,12 +164,12 @@ When in doubt: **use the default (24)**.
 
 ## See Also
 
-- [Main ID Documentation](ID.md) — Overview of all ID generators
-- [CUID v1](ID-CUID.md) — Process-sortable predecessor
-- [ULID](ID-ULID.md) — Distributed-safe sortable identifiers
-- [Comparison Guide](ID-Comparison.md) — Choosing the right ID type
+- [Main ID Documentation](ID) — Overview of all ID generators
+- [CUID v1](ID-CUID) — Process-sortable predecessor
+- [ULID](ID-ULID) — Distributed-safe sortable identifiers
+- [Comparison Guide](ID-Comparison) — Choosing the right ID type
 - [Original CUID2 Spec](https://github.com/paralleldrive/cuid2) — Reference implementation
 
 ---
 
-[← Back to ID Documentation](ID.md)
+[← Back to ID Documentation](ID)

@@ -424,11 +424,11 @@ message text.
 
 ## Related
 
-- [Tokens](Pact-Tokens.md) — JWT issue/verify/refresh and HMAC request
+- [Tokens](Pact-Tokens) — JWT issue/verify/refresh and HMAC request
   signing (what `autoIssue` mints).
-- [Authorization](Pact-Authorization.md) — bitmask permissions, modules, and
+- [Authorization](Pact-Authorization) — bitmask permissions, modules, and
   group-aware checks for the principal you just logged in.
 
 ---
 
-[← Back to Pact](Pact.md)
+[← Back to Pact](Pact)

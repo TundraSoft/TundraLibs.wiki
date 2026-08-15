@@ -16,17 +16,17 @@ The Cacher package provides a unified caching abstraction that works with multip
 | ------------------ | --------------------------------------------------------------------- | ------------------------------------------- |
 | `Cacher` (default) | Singleton manager for engine registration and cache instance creation | This page                                   |
 | `AbstractEngine`   | Base class for custom cache engine implementations                    | [Custom Engine](#custom-engine)             |
-| `./engines`        | Built-in engines: Memory, Redis, Memcached                            | [Cacher-Engines](Cacher-Engines.md) |
-| `./errors`         | `CacherError` and `CacherEngineError` error classes                   | [Cacher-Errors](Cacher-Errors.md)    |
+| `./engines`        | Built-in engines: Memory, Redis, Memcached                            | [Cacher-Engines](Cacher-Engines) |
+| `./errors`         | `CacherError` and `CacherEngineError` error classes                   | [Cacher-Errors](Cacher-Errors)    |
 | `./types`          | `CacherOptions`, `CacheValue`, `CacheValueOptions`                    | —                                           |
 
 ## Documentation
 
-- [Engines Overview](Cacher-Engines.md) — All built-in cache engines and their common API
-- [Memory Engine](Cacher-Memory.md) — In-process cache, no dependencies
-- [Redis Engine](Cacher-Redis.md) — Redis-backed cache with TLS support
-- [Memcached Engine](Cacher-Memcached.md) — Memcached-backed cache with TLS support
-- [Errors](Cacher-Errors.md) — Error classes and error code reference
+- [Engines Overview](Cacher-Engines) — All built-in cache engines and their common API
+- [Memory Engine](Cacher-Memory) — In-process cache, no dependencies
+- [Redis Engine](Cacher-Redis) — Redis-backed cache with TLS support
+- [Memcached Engine](Cacher-Memcached) — Memcached-backed cache with TLS support
+- [Errors](Cacher-Errors) — Error classes and error code reference
 
 ## Installation
 

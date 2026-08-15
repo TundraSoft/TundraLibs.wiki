@@ -111,7 +111,7 @@ router.get('/files/:path:-*', [handler]);
 > **Capture shape — validate before any filesystem use.** The value is
 > the raw remainder of the request path after the mount, percent-decoded
 > once. Lookup is deliberately **non-normalising** (see
-> [Routing → Slash handling](RadRouter-Routing.md)), so the capture is
+> [Routing → Slash handling](RadRouter-Routing)), so the capture is
 > _not_ guaranteed to be a clean, relative path. It **can**:
 >
 > - **start with `/`** — a doubled slash after the mount:
@@ -237,4 +237,4 @@ String(params); // ❌ TypeError: cannot convert to primitive
 
 ---
 
-[← Back to RadRouter](RadRouter.md)
+[← Back to RadRouter](RadRouter)

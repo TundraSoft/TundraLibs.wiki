@@ -15,25 +15,25 @@ published to [JSR](https://jsr.io) under the `@tundralibs` scope.
 
 <!-- workspace:packages:start -->
 
-- **[Ambient](Ambient.md)** — Cross-runtime request-scoped context over AsyncLocalStorage — correlation/trace ids and custom fields that survive await, no threading
-- **[Cacher](Cacher.md)** — Cross-runtime caching with a unified API over Memory, Redis, and Memcached engines
-- **[compat](compat.md)** — Compatibility layer smoothing API differences across Deno, Bun, and Node.js
-- **[Cronus](Cronus.md)** — Cross-runtime minute-resolution cron scheduler — tick-and-match (impossible expressions never crash), per-job overlap prevention, cron/run-once/run-now triggers.
-- **[crypt](crypt.md)** — Cross-runtime cryptography — hashing, AES/RSA encryption, HMAC/RSA signing, JWT, OTP, key derivation, and secure random
-- **[Doctor](Doctor.md)** — Decorator-driven dependency injection with Singleton, Scoped, and Transient vial lifecycles. The Doctor prescribes vials, dispenses doses, and treats patients.
-- **[drivers](drivers.md)** — Cross-runtime connection drivers for SQL (PostgreSQL, MariaDB/MySQL, SQLite), MongoDB, Redis, and Memcached
-- **[Guardian](Guardian.md)** — Schema validation for TypeScript — strict at compile time, forgiving at API boundaries
-- **[ID](ID.md)** — Cross-runtime ID generators — CUID/CUID2, ULID, MongoDB ObjectID, and sequential/simple IDs
-- **[MetroMan](MetroMan.md)** — Prometheus-compatible in-process metrics: Counter, Gauge, Histogram, Summary, and a central registry (MetroMan).
-- **[NORM](NORM.md)** — Typed, cross-runtime ORM over OQL and drivers — one schema drives types, validation, relations, migrations, and at-rest column encryption
-- **[OQL](OQL.md)** — Object Query Language - Type-safe, database-agnostic query definitions
-- **[Pact](Pact.md)** — Permissions, Authentication, Control & Tokens — a barebones auth kernel with BigInt-bitmask authorization, JWT/HMAC tokens, and pluggable identity hooks
-- **[RadRouter](RadRouter.md)** — Compressed radix-tree HTTP router — typed parameters, greedy patterns, versioned endpoints, generic middleware
-- **[RESTler](RESTler.md)** — Cross-runtime REST API client base class for building typed per-vendor SDKs on Deno, Bun, and Node.js
-- **[RPC](RPC.md)** — Remote Procedure Call + pub/sub framework over WebSocket — typed request/response, channels, middleware, and pluggable adapters
-- **[Slogger](Slogger.md)** — Cross-runtime structured logging that fans one record out to many formats in-process — console, JSON, syslog, file, HTTP, TCP
-- **[Tracer](Tracer.md)** — Cross-runtime distributed tracing — W3C Trace Context propagation, automatic span nesting via ambient async context, pluggable samplers and exporters
-- **[utils](utils.md)** — Core TypeScript building blocks — the typed Options + Events base class, BaseError, and shared helpers (config/env, memoize, IP/subnet, free-port)
+- **[Ambient](Ambient)** — Cross-runtime request-scoped context over AsyncLocalStorage — correlation/trace ids and custom fields that survive await, no threading
+- **[Cacher](Cacher)** — Cross-runtime caching with a unified API over Memory, Redis, and Memcached engines
+- **[compat](compat)** — Compatibility layer smoothing API differences across Deno, Bun, and Node.js
+- **[Cronus](Cronus)** — Cross-runtime minute-resolution cron scheduler — tick-and-match (impossible expressions never crash), per-job overlap prevention, cron/run-once/run-now triggers.
+- **[crypt](crypt)** — Cross-runtime cryptography — hashing, AES/RSA encryption, HMAC/RSA signing, JWT, OTP, key derivation, and secure random
+- **[Doctor](Doctor)** — Decorator-driven dependency injection with Singleton, Scoped, and Transient vial lifecycles. The Doctor prescribes vials, dispenses doses, and treats patients.
+- **[drivers](drivers)** — Cross-runtime connection drivers for SQL (PostgreSQL, MariaDB/MySQL, SQLite), MongoDB, Redis, and Memcached
+- **[Guardian](Guardian)** — Schema validation for TypeScript — strict at compile time, forgiving at API boundaries
+- **[ID](ID)** — Cross-runtime ID generators — CUID/CUID2, ULID, MongoDB ObjectID, and sequential/simple IDs
+- **[MetroMan](MetroMan)** — Prometheus-compatible in-process metrics: Counter, Gauge, Histogram, Summary, and a central registry (MetroMan).
+- **[NORM](NORM)** — Typed, cross-runtime ORM over OQL and drivers — one schema drives types, validation, relations, migrations, and at-rest column encryption
+- **[OQL](OQL)** — Object Query Language - Type-safe, database-agnostic query definitions
+- **[Pact](Pact)** — Permissions, Authentication, Control & Tokens — a barebones auth kernel with BigInt-bitmask authorization, JWT/HMAC tokens, and pluggable identity hooks
+- **[RadRouter](RadRouter)** — Compressed radix-tree HTTP router — typed parameters, greedy patterns, versioned endpoints, generic middleware
+- **[RESTler](RESTler)** — Cross-runtime REST API client base class for building typed per-vendor SDKs on Deno, Bun, and Node.js
+- **[RPC](RPC)** — Remote Procedure Call + pub/sub framework over WebSocket — typed request/response, channels, middleware, and pluggable adapters
+- **[Slogger](Slogger)** — Cross-runtime structured logging that fans one record out to many formats in-process — console, JSON, syslog, file, HTTP, TCP
+- **[Tracer](Tracer)** — Cross-runtime distributed tracing — W3C Trace Context propagation, automatic span nesting via ambient async context, pluggable samplers and exporters
+- **[utils](utils)** — Core TypeScript building blocks — the typed Options + Events base class, BaseError, and shared helpers (config/env, memoize, IP/subnet, free-port)
 
 <!-- workspace:packages:end -->
 

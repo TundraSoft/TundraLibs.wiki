@@ -223,7 +223,7 @@ engine.on('query', (_id, result) => {
 For distributed tracing, `@tundralibs/tracer` documents a ready-made recipe
 that turns these events into correctly-parented `CLIENT` spans — one handler,
 zero coupling in either direction: see
-[Tracing drivers without wrapping every call](Tracer-Recipes.md#tracing-drivers-without-wrapping-every-call).
+[Tracing drivers without wrapping every call](Tracer-Recipes#tracing-drivers-without-wrapping-every-call).
 
 > `EngineQueryResult.query` contains the **statement**. Forwarding it to a log
 > or trace backend can leak user data — sanitise first, or leave it off.

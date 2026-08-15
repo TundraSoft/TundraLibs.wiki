@@ -16,7 +16,7 @@ The typed error hierarchy for `@tundralibs/cronus`.
 ## Hierarchy
 
 All package errors extend `CronusError`, which extends `BaseError`
-from [Utils](utils.md) — so every error carries the
+from [Utils](utils) — so every error carries the
 project-wide contract: typed `context`, cause chains, and JSON
 serialisation.
 
@@ -79,10 +79,10 @@ try {
 
 ## Related Documentation
 
-- [Cronus-Jobs](Cronus-Jobs.md) - Where these errors surface
-- [Cronus-Schedule-Syntax](Cronus-Schedule-Syntax.md) - What
+- [Cronus-Jobs](Cronus-Jobs) - Where these errors surface
+- [Cronus-Schedule-Syntax](Cronus-Schedule-Syntax) - What
   makes a schedule invalid
 
 ---
 
-[← Back to Cronus](Cronus.md)
+[← Back to Cronus](Cronus)

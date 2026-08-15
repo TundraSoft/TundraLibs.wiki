@@ -41,7 +41,7 @@ cron.start();
 
 Registration is loud: a duplicate name, a malformed schedule, or a
 non-function action throw immediately (see
-[Cronus-Errors](Cronus-Errors.md)) — never a silent
+[Cronus-Errors](Cronus-Errors)) — never a silent
 never-fires. Jobs can be added and removed while the ticker runs.
 
 ## Overlap prevention
@@ -143,7 +143,7 @@ add(name: string, schedule: string, action: CronusAction, options?: CronusJobOpt
 
 - `name` - Unique job name.
 - `schedule` - A 5-field cron expression
-  ([syntax](Cronus-Schedule-Syntax.md)).
+  ([syntax](Cronus-Schedule-Syntax)).
 - `action` - Sync or async function; receives a `CronusRunContext`.
 - `options` - `{ once?: boolean; enabled?: boolean }` (defaults:
   `false`, `true`).
@@ -199,11 +199,11 @@ already running (overlap guard), `true` after the run settles.
 
 ## Related Documentation
 
-- [Cronus-Schedule-Syntax](Cronus-Schedule-Syntax.md) - Expression
+- [Cronus-Schedule-Syntax](Cronus-Schedule-Syntax) - Expression
   syntax and matching semantics
-- [Cronus-Errors](Cronus-Errors.md) - The typed error
+- [Cronus-Errors](Cronus-Errors) - The typed error
   hierarchy
 
 ---
 
-[← Back to Cronus](Cronus.md)
+[← Back to Cronus](Cronus)

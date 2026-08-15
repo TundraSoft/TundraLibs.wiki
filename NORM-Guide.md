@@ -61,7 +61,7 @@ or `neon`, `turso`, `d1` (fetch-only, for edge/serverless runtimes). This
 guide imports the root `@tundralibs/norm` barrel throughout, which
 registers all seven and is server-only; on an edge runtime import
 `@tundralibs/norm/core` plus the single engine module you need — see
-**[Choosing an entry point](NORM.md#choosing-an-entry-point)**.
+**[Choosing an entry point](NORM#choosing-an-entry-point)**.
 
 ## 2. Model the schema
 
@@ -158,7 +158,7 @@ Day 2, you change a model. `snapshot()` writes `0002.json`; `plan()`
 shows the diff; `apply()` runs it. A rename is a one-line hint
 (`renamedFrom: 'oldName'`) so data survives; a forgotten rename shows
 up as a **blocked drop** and `apply()` refuses rather than silently
-losing a column. See [Migrations](NORM-Migrations.md) for rebuilds,
+losing a column. See [Migrations](NORM-Migrations) for rebuilds,
 stored plans, and the advisory lock.
 
 ## 4. Insert and read
@@ -195,7 +195,7 @@ const admins = await db.repo('Users').find({ '@role': 'admin' }, {
 
 Validation runs before any SQL — an out-of-range `role` or a too-short
 `displayName` is a `NormValidationError`, not a database error. See
-[Querying](NORM-Querying.md) for the full filter and projection
+[Querying](NORM-Querying) for the full filter and projection
 reference.
 
 ## 5. Encryption in practice
@@ -226,7 +226,7 @@ await db.repo('Users').findOne({ '@password': 'hunter2boat' }); // matches Ada
 
 Encrypted non-string columns keep their type. `Profiles.birthday` is a
 `Date` in TypeScript and TEXT ciphertext at rest — you read a `Date`
-back. See [Security](NORM-Security.md) for the codec, masks, digest
+back. See [Security](NORM-Security) for the codec, masks, digest
 columns, and the crypto override hooks.
 
 ## 6. Relations
@@ -294,7 +294,7 @@ is **truncated** — and a truncated report looks complete. Pass
 `limit: 0` for every group or an explicit `limit` to page it. Norm emits
 a `grouped-page-cap` warning event when a grouped read fills the default
 page, so the truncation is at least never silent. See
-[Grouped reports are paged like any other read](NORM-Querying.md#grouped-reports-are-paged-like-any-other-read).
+[Grouped reports are paged like any other read](NORM-Querying#grouped-reports-are-paged-like-any-other-read).
 
 For anything the typed surface can't express, drop to the IR escape
 hatch (`db.query(ir, { entity })`, which still decrypts) or raw SQL
@@ -328,7 +328,7 @@ belonging to another tenant; declare a `unique` over
 `ON CONFLICT` target as well. `truncate` is the exception: it takes no `WHERE`, so on a
 scoped handle it **refuses** rather than wipe every tenant — use
 `delete({})` to clear only the current scope. A scope column an entity
-doesn't have is gracefully skipped. See [Scoping](NORM-Scoping.md).
+doesn't have is gracefully skipped. See [Scoping](NORM-Scoping).
 
 ## 9. Transactions
 
@@ -410,4 +410,4 @@ does exactly this.
 
 ---
 
-[← Back to NORM](NORM.md)
+[← Back to NORM](NORM)

@@ -1,7 +1,7 @@
 # build
 
 Dev-time codegen that scans `@Vial`-decorated classes and writes a
-`VialRegistry` type augmentation, so [`inject('Token')`](Doctor-Inject.md) is
+`VialRegistry` type augmentation, so [`inject('Token')`](Doctor-Inject) is
 typed without importing the class.
 
 ![Deno](https://img.shields.io/badge/Deno-000000?logo=deno)
@@ -89,7 +89,7 @@ pipelines; `build` is `scan` + `render` + write.
 ## Caveats
 
 - The token **is** the class name — names must be unique and **survive
-  minification**. See [inject caveats](Doctor-Inject.md#caveats).
+  minification**. See [inject caveats](Doctor-Inject#caveats).
 - Only `@Vial`-decorated classes are scanned. Vials registered via
   `Doctor.prescribe(...)` / a factory are not found; add those to the registry
   by hand.
@@ -104,9 +104,9 @@ pipelines; `build` is `scan` + `render` + write.
 
 ## See also
 
-- [inject](Doctor-Inject.md) — consumes the generated `VialRegistry`
-- [@Vial](Doctor-Vial.md) — the decorator `build` scans
+- [inject](Doctor-Inject) — consumes the generated `VialRegistry`
+- [@Vial](Doctor-Vial) — the decorator `build` scans
 
 ---
 
-[← Back to Doctor](Doctor.md)
+[← Back to Doctor](Doctor)

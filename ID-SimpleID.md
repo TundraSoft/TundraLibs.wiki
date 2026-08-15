@@ -562,14 +562,14 @@ const orderGen = simpleID(0, 5);
 
 ## Related Documentation
 
-- [ID Package Overview](ID.md) - Main documentation and feature comparison
-- [NanoID](ID-NanoID.md) - Compact, URL-safe unique identifiers
-- [ObjectID](ID-ObjectID.md) - MongoDB-inspired identifiers
-- [ULID](ID-ULID.md) - Universally unique lexicographically sortable IDs
-- [SequenceID](ID-SequenceID.md) - Continuous sequential IDs with timestamps
-- [Comparison Guide](ID-Comparison.md) - Detailed comparison of all ID types
-- [Performance Benchmarks](ID-Performance.md) - Speed and efficiency metrics
+- [ID Package Overview](ID) - Main documentation and feature comparison
+- [NanoID](ID-NanoID) - Compact, URL-safe unique identifiers
+- [ObjectID](ID-ObjectID) - MongoDB-inspired identifiers
+- [ULID](ID-ULID) - Universally unique lexicographically sortable IDs
+- [SequenceID](ID-SequenceID) - Continuous sequential IDs with timestamps
+- [Comparison Guide](ID-Comparison) - Detailed comparison of all ID types
+- [Performance Benchmarks](ID-Performance) - Speed and efficiency metrics
 
 ---
 
-[← Back to ID Documentation](ID.md)
+[← Back to ID Documentation](ID)

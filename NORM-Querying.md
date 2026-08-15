@@ -362,7 +362,7 @@ local column (e.g. `'@id': true`) alongside the relations.
 ## Relations
 
 Relations are declared as foreign keys that reference the target's
-registry key (see [Schema definition](NORM-Schema.md)). NORM resolves
+registry key (see [Schema definition](NORM-Schema)). NORM resolves
 three cardinalities in query results:
 
 - **belongsTo** — the FK side; always `object | null` (LEFT join).
@@ -531,7 +531,7 @@ scope.
 
 Write methods live on `Repo` (TABLE entities). Reads and full details
 of validation, hooks, encryption, and defaults are covered in
-[Schema definition](NORM-Schema.md); the query-side essentials:
+[Schema definition](NORM-Schema); the query-side essentials:
 
 ### insert
 
@@ -625,7 +625,7 @@ target itself is emitted exactly as you spell it unless the entity
 declares a unique group covering scope + `conflictKeys`, in which case
 the scope is folded in as well; that folded shape is also what closes
 the probe's check-then-act race. See
-[Scoping](NORM-Scoping.md#how-the-cross-scope-guarantee-is-enforced).
+[Scoping](NORM-Scoping#how-the-cross-scope-guarantee-is-enforced).
 
 ### truncate
 
@@ -639,7 +639,7 @@ await db.repo('Links').truncate({ cascade: true });
 
 `truncate` **refuses** on a `db.scope(...)` handle: `TRUNCATE` carries
 no `WHERE`, so it would empty every scope's rows — use `delete({})` to
-clear only the current scope. See [Scoping](NORM-Scoping.md#writes).
+clear only the current scope. See [Scoping](NORM-Scoping#writes).
 
 ## Escape hatches
 
@@ -705,14 +705,14 @@ const plain = await db.decrypt(rows.data[0]!.email);
 
 ## Related documentation
 
-- [Schema definition](NORM-Schema.md) — columns, entities, relations,
+- [Schema definition](NORM-Schema) — columns, entities, relations,
   hooks, validators, encryption markers.
-- [Security](NORM-Security.md) — encryption, digest columns, masks, and
+- [Security](NORM-Security) — encryption, digest columns, masks, and
   the crypto override hooks.
-- [Scoping](NORM-Scoping.md) — tenant scoping and always-on default
+- [Scoping](NORM-Scoping) — tenant scoping and always-on default
   filters that ride every read and write.
-- [Migrations](NORM-Migrations.md) — the `Migrator` workflow.
+- [Migrations](NORM-Migrations) — the `Migrator` workflow.
 
 ---
 
-[← Back to NORM](NORM.md)
+[← Back to NORM](NORM)

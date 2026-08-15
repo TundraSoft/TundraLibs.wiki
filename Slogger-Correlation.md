@@ -53,7 +53,7 @@ Two properties to rely on:
 
 ## Request context via ambient
 
-[`ambient`](Ambient.md) carries a request-scoped bag across every
+[`ambient`](Ambient) carries a request-scoped bag across every
 `await`. Hand its live bag to the provider and every line in the request
 carries the request's context, with no per-call argument:
 
@@ -70,7 +70,7 @@ the live bag at log time, not a snapshot.
 
 ## Trace identity via tracer
 
-[`tracer`](Tracer.md) keeps its active span in its own store —
+[`tracer`](Tracer) keeps its active span in its own store —
 it writes nothing into the request bag. Read it in the same provider:
 
 ```typescript ignore
@@ -145,4 +145,4 @@ const log = LogManager.createSlogger({
 
 The composition-root pattern behind this — who owns which store, and why none
 of these packages import each other — is documented once, canonically, in
-[Ambient-Integration](Ambient-Integration.md).
+[Ambient-Integration](Ambient-Integration).

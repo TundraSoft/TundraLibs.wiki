@@ -220,11 +220,11 @@ bitmask; ownership, tenancy, and attribute rules stay where the data lives.
 
 ## Related
 
-- [Groups](Pact-Groups.md) — resolving and caching group-based grants,
+- [Groups](Pact-Groups) — resolving and caching group-based grants,
   OR-combined across a principal's groups.
-- [Tokens](Pact-Tokens.md) — embedding a grants map in a JWT (BigInt masks
+- [Tokens](Pact-Tokens) — embedding a grants map in a JWT (BigInt masks
   serialized as strings).
 
 ---
 
-[← Back to Pact](Pact.md)
+[← Back to Pact](Pact)

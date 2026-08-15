@@ -738,13 +738,13 @@ function getCreatedAt(doc: Document): Date {
 
 ## See Also
 
-- [Main ID Documentation](ID.md) - Overview of all ID generators
-- [ObjectID Documentation](ID-ObjectID.md) - MongoDB-compatible identifiers
-- [NanoID Documentation](ID-NanoID.md) - Compact URL-safe IDs
-- [SequenceID Documentation](ID-SequenceID.md) - Sequential identifiers
-- [Comparison Guide](ID-Comparison.md) - Choosing the right ID type
+- [Main ID Documentation](ID) - Overview of all ID generators
+- [ObjectID Documentation](ID-ObjectID) - MongoDB-compatible identifiers
+- [NanoID Documentation](ID-NanoID) - Compact URL-safe IDs
+- [SequenceID Documentation](ID-SequenceID) - Sequential identifiers
+- [Comparison Guide](ID-Comparison) - Choosing the right ID type
 - [ULID Specification](https://github.com/ulid/spec) - Official ULID spec
 
 ---
 
-[← Back to ID Documentation](ID.md)
+[← Back to ID Documentation](ID)

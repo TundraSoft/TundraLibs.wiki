@@ -18,7 +18,7 @@ A monotonic counter — values only ever increase.
 Reach for `Counter` when you want a cumulative count that only goes
 up — requests served, errors raised, bytes written. For values that
 move both directions (queue depth, active connections), use
-[Gauge](MetroMan-Gauge.md) instead.
+[Gauge](MetroMan-Gauge) instead.
 
 ## Quick Start
 
@@ -82,7 +82,7 @@ and returns `true` if a series was actually removed. Both inherited from
 ### `toJSON()` / `toString()` / `toPrometheus()` / `dump(mode)`
 
 Inherited from `BaseMetric`. See the
-[main README](MetroMan.md#output-formats) for the output shapes.
+[main README](MetroMan#output-formats) for the output shapes.
 
 ## Output
 
@@ -98,4 +98,4 @@ http_requests_total{status="500",method="GET"} 1
 
 ---
 
-[← Back to MetroMan](MetroMan.md)
+[← Back to MetroMan](MetroMan)

@@ -59,7 +59,7 @@ const h = Doctor.resolve(RequestHandler, `req-${reqId}`);
 
 ### Returning an `@Inoculate`d instance from a `@Vial` factory
 
-A registered [`@Vial` factory](Doctor-Vial.md#factory-hook) is Doctor's
+A registered [`@Vial` factory](Doctor-Vial#factory-hook) is Doctor's
 construction mechanism for that vial. When the factory body does
 `new SomeInoculated()` and **returns that instance**, the wrapper's
 auto-treat and the driving `dispense`/`resolve` do not both fire — the
@@ -69,7 +69,7 @@ instance is treated **exactly once**:
   **operation's scope** (the one passed to `dispense`/`resolve`) fills in,
   so a factory returning an `@Inoculate()` instance whose `@Dose` is
   SCOPED resolves under the caller's scope rather than throwing
-  [`ScopeRequiredError`](Doctor-Errors.md#scoperequirederror).
+  [`ScopeRequiredError`](Doctor-Errors#scoperequirederror).
 - A dependency is built **once** — no orphaned first copy of a TRANSIENT
   `@Dose`.
 
@@ -105,7 +105,7 @@ outside a factory:
   own decoration scope), it is injected on `new`, ready to use in the
   factory body.
 - With a SCOPED `@Dose` and **no** decoration scope of its own, it throws
-  [`ScopeRequiredError`](Doctor-Errors.md#scoperequirederror) —
+  [`ScopeRequiredError`](Doctor-Errors#scoperequirederror) —
   it is not the returned value, so the operation-scope fallback is not its
   to take. Give such a collaborator its own `@Inoculate('scope')`, or
   return it from the factory, if it genuinely needs a scope.
@@ -162,7 +162,7 @@ after every field (base and subclass) has initialized. Because that
 wrapper captures its **own** `scope` argument, **repeat the base's scope
 on it** — a bare `@Inoculate()` treats with no scope, so a SCOPED base
 dependency throws
-[`ScopeRequiredError`](Doctor-Errors.md#scoperequirederror):
+[`ScopeRequiredError`](Doctor-Errors#scoperequirederror):
 
 ```typescript
 @Inoculate('background-job') // repeat the base's scope — its own wrapper
@@ -232,9 +232,9 @@ handler.db.query('SELECT 1');
 
 At `new` time, propagated from `Doctor.treat`:
 
-- [`UnregisteredVialError`](Doctor-Errors.md#unregisteredvialerror)
+- [`UnregisteredVialError`](Doctor-Errors#unregisteredvialerror)
   — required `@Dose` dependency has no registered vial.
-- [`ScopeRequiredError`](Doctor-Errors.md#scoperequirederror)
+- [`ScopeRequiredError`](Doctor-Errors#scoperequirederror)
   — a required `@Dose` dependency is SCOPED but the decorator was
   invoked as `@Inoculate()` (no default scope).
 
@@ -261,4 +261,4 @@ Rule of thumb:
 
 ---
 
-[← Back to Doctor](Doctor.md)
+[← Back to Doctor](Doctor)

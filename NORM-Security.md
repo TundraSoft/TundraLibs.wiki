@@ -56,7 +56,7 @@ they constrain the plaintext, and `Column.hash(algo)` exposes no
 `.encrypt()`. Invalid combinations simply do not type-check.
 
 This page expands the **At-rest encryption** summary in the
-[NORM README](NORM.md#at-rest-encryption).
+[NORM README](NORM#at-rest-encryption).
 
 ## Configuration
 
@@ -493,7 +493,7 @@ Column 'Users.pin': digest algorithm changes cannot be migrated —
   backfill from source data instead.
 ```
 
-See **[Migrations](NORM-Migrations.md)** for the rebuild engine, stored
+See **[Migrations](NORM-Migrations)** for the rebuild engine, stored
 plans, and the advisory lock.
 
 ## Read-path decrypt failures — `onDecryptFailure`
@@ -638,7 +638,7 @@ Be precise about what NORM does **not** do yet:
   is an equality _filter_ (not a join), so an `.encrypt().hash()` scope
   column rewrites to digest equality on its `<col>_hash` sibling and
   works — a plain `.encrypt()` scope column (no hash) is still rejected.
-  See [Scoping](NORM-Scoping.md#rules-and-limits).
+  See [Scoping](NORM-Scoping#rules-and-limits).
 - **Encrypted columns are not orderable or aggregatable.** IV-random
   ciphertext never groups; aggregating an encrypted column is rejected
   up front.
@@ -654,16 +654,16 @@ Be precise about what NORM does **not** do yet:
 
 ## Related Documentation
 
-- [Schema definition](NORM-Schema.md) — the full `Column.*` builder
+- [Schema definition](NORM-Schema) — the full `Column.*` builder
   reference, entities, relations, hooks, and validators.
-- [Querying](NORM-Querying.md) — filters, projections, and how hashed
+- [Querying](NORM-Querying) — filters, projections, and how hashed
   columns fit the filter language.
-- [Migrations](NORM-Migrations.md) — the rebuild engine, crypto flips,
+- [Migrations](NORM-Migrations) — the rebuild engine, crypto flips,
   and stored plans.
-- [Scoping](NORM-Scoping.md) — tenant scoping and how scope columns
+- [Scoping](NORM-Scoping) — tenant scoping and how scope columns
   interact with encryption (plain `.encrypt()` rejected;
   `.encrypt().hash()` matched via the digest sibling).
 
 ---
 
-[← Back to NORM](NORM.md)
+[← Back to NORM](NORM)

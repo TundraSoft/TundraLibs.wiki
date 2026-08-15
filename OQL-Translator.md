@@ -638,10 +638,10 @@ This reference covers:
 
 ## Related Documentation
 
-- [Type System](OQL-Types.md) - Query type definitions
-- [Validators](OQL-Asserts.md) - Runtime validation
+- [Type System](OQL-Types) - Query type definitions
+- [Validators](OQL-Asserts) - Runtime validation
 - [Compatibility](https://github.com/TundraSoft/TundraLibs/blob/main/packages/oql/docs/Compatibility.md) - Feature compatibility matrix
 
 ---
 
-[← Back to OQL](OQL.md)
+[← Back to OQL](OQL)

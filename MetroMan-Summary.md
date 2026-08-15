@@ -21,7 +21,7 @@ time window.
 Reach for `Summary` when you need exact quantiles (p50/p90/p99) over
 a single instance's recent observations. For distributions that
 aggregate cleanly across instances, use
-[Histogram](MetroMan-Histogram.md) instead — summaries don't
+[Histogram](MetroMan-Histogram) instead — summaries don't
 combine across processes.
 
 ## Quick Start
@@ -155,4 +155,4 @@ http_request_seconds_count{route="/users"} 2
 
 ---
 
-[← Back to MetroMan](MetroMan.md)
+[← Back to MetroMan](MetroMan)

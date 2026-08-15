@@ -154,7 +154,7 @@ const passwordHash = Column.varchar(64).hidden().unfilterable();
 ### Validators
 
 Validators emit plain constraint data on the spec and are enforced by
-the generated [Guardian](Guardian.md) before any SQL runs.
+the generated [Guardian](Guardian) before any SQL runs.
 Which validators exist depends on the builder kind:
 
 | Builder kind | Factories                                                                                       | Validators                                                   |
@@ -270,7 +270,7 @@ const email = Column.varchar(255).encrypt().hash();
 deterministic `<col>_hash` sibling column — see
 [Hash siblings](#hash-siblings). Full details on the crypto pipeline,
 digests, and override hooks live in
-[Security](NORM-Security.md).
+[Security](NORM-Security).
 
 ### Digest columns
 
@@ -764,7 +764,7 @@ through `renamedFrom` so a rename doesn't drop every stored digest.
 Declaring your own column named `<col>_hash` that collides with a
 synthesized sibling is an error at `Entity()`. For the crypto pipeline,
 digest algorithms, masks, and override hooks, see
-[Security](NORM-Security.md).
+[Security](NORM-Security).
 
 ## Schemas and composition
 
@@ -811,21 +811,21 @@ fails loudly with named errors when:
   missing cross-schema targets, skips it.
 
 Once composed, the registry is what you hand to the Norm handle to open
-repos over your entities (see the [Norm README](NORM.md) quick
-start and [Querying](NORM-Querying.md)).
+repos over your entities (see the [Norm README](NORM) quick
+start and [Querying](NORM-Querying)).
 
 ## Related documentation
 
-- [Querying](NORM-Querying.md) — filters, typed projections, relations,
+- [Querying](NORM-Querying) — filters, typed projections, relations,
   aggregates, and pagination.
-- [Security](NORM-Security.md) — encryption, digest siblings, masks,
+- [Security](NORM-Security) — encryption, digest siblings, masks,
   and crypto override hooks.
-- [Migrations](NORM-Migrations.md) — snapshots, plans, the rebuild
+- [Migrations](NORM-Migrations) — snapshots, plans, the rebuild
   engine, and `renamedFrom` hints.
-- [Scoping](NORM-Scoping.md) — tenant scoping and default filters.
+- [Scoping](NORM-Scoping) — tenant scoping and default filters.
 
 ---
 
-[← Back to NORM](NORM.md)
+[← Back to NORM](NORM)
 </content>
 </invoke>

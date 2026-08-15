@@ -74,7 +74,7 @@ const cache = new MemoryCacher('user-cache', { defaultExpiry: 300 });
 
 ### Methods
 
-All methods are inherited from `AbstractEngine`. See [Cacher Engines](Cacher-Engines.md#common-api) for the full method signatures.
+All methods are inherited from `AbstractEngine`. See [Cacher Engines](Cacher-Engines#common-api) for the full method signatures.
 
 | Method                         | Returns                   | Description                            |
 | ------------------------------ | ------------------------- | -------------------------------------- |
@@ -185,4 +185,4 @@ cache.finalize();
 
 ---
 
-[← Back to Cacher Engines](Cacher-Engines.md)
+[← Back to Cacher Engines](Cacher-Engines)

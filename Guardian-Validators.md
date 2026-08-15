@@ -332,7 +332,7 @@ Construction throws if any allowed value isn't a string, or if two values lowerc
 
 ### Discriminator field
 
-`Guardian.literal(value)` is the idiomatic way to declare a discriminator field for [discriminated unions](Guardian-Schemas.md#discriminated-union):
+`Guardian.literal(value)` is the idiomatic way to declare a discriminator field for [discriminated unions](Guardian-Schemas#discriminated-union):
 
 ```typescript
 import { Guardian } from '@tundralibs/guardian';
@@ -403,4 +403,4 @@ The full method list for each guardian is in its TypeScript declaration; this do
 
 ---
 
-[← Back to Guardian](Guardian.md)
+[← Back to Guardian](Guardian)

@@ -889,9 +889,9 @@ assertQueryFilter({ '@age': { $invalid: 18 } }, ['age']);
 
 ## Related Documentation
 
-- [Type System](OQL-Types.md) - Query type definitions
-- [Translators](OQL-Translator.md) - SQL/NoSQL translation
+- [Type System](OQL-Types) - Query type definitions
+- [Translators](OQL-Translator) - SQL/NoSQL translation
 
 ---
 
-[← Back to OQL](OQL.md)
+[← Back to OQL](OQL)

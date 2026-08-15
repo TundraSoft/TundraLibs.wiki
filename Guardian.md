@@ -20,12 +20,12 @@ Guardian builds validation pipelines as composable transform functions. You desc
 
 | Topic                                                | Description                                                 |
 | ---------------------------------------------------- | ----------------------------------------------------------- |
-| [Validators](Guardian-Validators.md)            | Per-type guardians: string, number, boolean, date, etc.     |
-| [Schemas](Guardian-Schemas.md)                  | Composition: objects, arrays, tuples, records, unions       |
-| [Refinements](Guardian-Refinements.md)          | `.refine()`, `.superRefine()`, `.process()`, `.transform()` |
-| [Errors](Guardian-Errors.md)                    | `GuardianError`, paths, causes, multi-field reporting       |
-| [Documentation Emit](Guardian-Documentation.md) | `.toOpenAPI()` · `.toJSONSchema()` · `.toMarkdown()`        |
-| [Examples](Guardian-Examples.md)                | Request validation, form parsing, config loading, more      |
+| [Validators](Guardian-Validators)            | Per-type guardians: string, number, boolean, date, etc.     |
+| [Schemas](Guardian-Schemas)                  | Composition: objects, arrays, tuples, records, unions       |
+| [Refinements](Guardian-Refinements)          | `.refine()`, `.superRefine()`, `.process()`, `.transform()` |
+| [Errors](Guardian-Errors)                    | `GuardianError`, paths, causes, multi-field reporting       |
+| [Documentation Emit](Guardian-Documentation) | `.toOpenAPI()` · `.toJSONSchema()` · `.toMarkdown()`        |
+| [Examples](Guardian-Examples)                | Request validation, form parsing, config loading, more      |
 
 ## Installation
 
@@ -116,7 +116,7 @@ QuerySchema.parse({ page: '3', limit: '20', q: 'guardian' });
 // → { page: 3, limit: 20, q: 'guardian' }
 ```
 
-See [Validators](Guardian-Validators.md#coercion-rules) for the full coercion rules per type.
+See [Validators](Guardian-Validators#coercion-rules) for the full coercion rules per type.
 
 ### Discriminated unions
 
@@ -178,7 +178,7 @@ const Trimmed = Guardian.preprocess(
 const Url = Guardian.instanceof(URL);
 ```
 
-See [Schemas](Guardian-Schemas.md) for the full set, including `instanceof`, `preprocess`, `never`, and `catchall` on objects.
+See [Schemas](Guardian-Schemas) for the full set, including `instanceof`, `preprocess`, `never`, and `catchall` on objects.
 
 ### Nominal brands
 
@@ -217,7 +217,7 @@ UserSchema.toMarkdown(); // Markdown documentation for the schema
 
 **Refinements run at declaration position.** `schema.refine(check, 'msg').transform(reshape)` runs `check` _before_ `transform`. `.refine()` short-circuits on first failure; `.superRefine([...])` accumulates failures across the array so multi-field validation reports every problem.
 
-**Errors carry absolute paths.** Every `GuardianError` has a structured `path: ReadonlyArray<string|number>` that names the failure site from the root. Use `err.leafErrors()` to iterate every concrete-field failure with its absolute path — see [Errors](Guardian-Errors.md).
+**Errors carry absolute paths.** Every `GuardianError` has a structured `path: ReadonlyArray<string|number>` that names the failure site from the root. Use `err.leafErrors()` to iterate every concrete-field failure with its absolute path — see [Errors](Guardian-Errors).
 
 **Validation, documentation, and codegen share one source.** A Guardian schema is also an OpenAPI fragment, a JSON Schema document, and a Markdown reference. The shape is the schema; the schema is the docs.
 

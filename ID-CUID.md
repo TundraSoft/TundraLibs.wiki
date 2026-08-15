@@ -34,7 +34,7 @@ rolling counter, a per-process fingerprint, and a random tail — giving you:
 Pairs with `Guardian.string().cuid()` from `@tundralibs/guardian`, which
 validates the same 25-char `c[a-z0-9]{24}` format.
 
-> **Looking for CUID2?** Use [cuid2](ID-CUID2.md) instead — it's
+> **Looking for CUID2?** Use [cuid2](ID-CUID2) instead — it's
 > cryptographically secure, deliberately not time-sortable (so the
 > minting time can't be reconstructed from the ID), and configurable
 > length. CUID v1 is kept for compatibility and process-local
@@ -144,10 +144,10 @@ const ok = CuidGuard.parse(id); // round-trips cleanly
 **Prefer something else when:**
 
 - You need cryptographic collision resistance → use
-  [cuid2](ID-CUID2.md).
+  [cuid2](ID-CUID2).
 - You need distributed sortability across machines without coordination
-  → use [ulid](ID-ULID.md).
-- You need MongoDB-native IDs → use [ObjectID](ID-ObjectID.md).
+  → use [ulid](ID-ULID).
+- You need MongoDB-native IDs → use [ObjectID](ID-ObjectID).
 
 ## CUID vs CUID2
 
@@ -165,12 +165,12 @@ CUID2 when it doesn't.
 
 ## See Also
 
-- [Main ID Documentation](ID.md) — Overview of all ID generators
-- [CUID2](ID-CUID2.md) — Cryptographically secure successor
-- [ULID](ID-ULID.md) — Distributed-safe sortable identifiers
-- [Comparison Guide](ID-Comparison.md) — Choosing the right ID type
+- [Main ID Documentation](ID) — Overview of all ID generators
+- [CUID2](ID-CUID2) — Cryptographically secure successor
+- [ULID](ID-ULID) — Distributed-safe sortable identifiers
+- [Comparison Guide](ID-Comparison) — Choosing the right ID type
 - [Original CUID Spec](https://github.com/paralleldrive/cuid) — Reference implementation
 
 ---
 
-[← Back to ID Documentation](ID.md)
+[← Back to ID Documentation](ID)

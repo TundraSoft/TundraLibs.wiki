@@ -282,8 +282,8 @@ The custom message replaces the default template; the structured `context.*` fie
 
 When you emit OpenAPI / JSON Schema documentation, **custom error messages do not carry over**. JSON Schema has no standard error-message vocabulary; OpenAPI has none either. Messages stay runtime-only.
 
-If you need user-facing field labels in form generators, use `.describe({ title, description })` — those _do_ survive into the emitted schema. See [Documentation Emit](Guardian-Documentation.md).
+If you need user-facing field labels in form generators, use `.describe({ title, description })` — those _do_ survive into the emitted schema. See [Documentation Emit](Guardian-Documentation).
 
 ---
 
-[← Back to Guardian](Guardian.md)
+[← Back to Guardian](Guardian)

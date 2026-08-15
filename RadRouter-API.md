@@ -1,8 +1,8 @@
 # API reference
 
 Full surface of `@tundralibs/radrouter`. For runtime semantics see
-[Patterns](RadRouter-Patterns.md) and
-[Routing](RadRouter-Routing.md).
+[Patterns](RadRouter-Patterns) and
+[Routing](RadRouter-Routing).
 
 ## Table of Contents
 
@@ -183,4 +183,4 @@ import type {
 
 ---
 
-[← Back to RadRouter](RadRouter.md)
+[← Back to RadRouter](RadRouter)

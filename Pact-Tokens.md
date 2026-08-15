@@ -1,7 +1,7 @@
 # Tokens
 
 PACT's token layer: issue, verify, and refresh JWTs, and HMAC-sign arbitrary
-request content - both delegated to [`@tundralibs/crypt`](crypt.md).
+request content - both delegated to [`@tundralibs/crypt`](crypt).
 Keys and the signing algorithm are configured once at construction, and every
 token operation reads that configuration.
 
@@ -94,8 +94,8 @@ Permission grants are a `{ module -> BigInt mask }` map, and BigInt is not
 JSON-serializable, so pass grants through `serializeGrants` (each mask
 becomes a decimal string) before embedding them in a payload - and
 `deserializeGrants` after verifying. See
-[Groups](Pact-Groups.md) for `grantsForGroups` and
-[Authorization](Pact-Authorization.md) for the mask model.
+[Groups](Pact-Groups) for `grantsForGroups` and
+[Authorization](Pact-Authorization) for the mask model.
 
 ```typescript
 import { PACT, serializeGrants } from '@tundralibs/pact';
@@ -268,10 +268,10 @@ in turn and still rejects with a listener's rejection.
 
 ## Related
 
-- [Authorization](Pact-Authorization.md) - the BigInt bitmask model, grants, and permission checks
-- [OAuth](Pact-OAuth.md) - the login seam and built-in OAuth2/PKCE providers
-- [API Keys](Pact-ApiKeys.md) - minting and verifying self-contained API key pairs
+- [Authorization](Pact-Authorization) - the BigInt bitmask model, grants, and permission checks
+- [OAuth](Pact-OAuth) - the login seam and built-in OAuth2/PKCE providers
+- [API Keys](Pact-ApiKeys) - minting and verifying self-contained API key pairs
 
 ---
 
-[← Back to Pact](Pact.md)
+[← Back to Pact](Pact)

@@ -1,6 +1,6 @@
 # Schemas
 
-Composition primitives: building structured types from the [validators](Guardian-Validators.md).
+Composition primitives: building structured types from the [validators](Guardian-Validators).
 
 ## Table of Contents
 
@@ -704,4 +704,4 @@ type UserId = Brand<string, 'UserId'>;
 
 ---
 
-[← Back to Guardian](Guardian.md)
+[← Back to Guardian](Guardian)

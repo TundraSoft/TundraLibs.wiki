@@ -184,4 +184,4 @@ await ambient.run(
 
 For non-request context in workers — the current tenant, say — prefer a
 dedicated `createContext` store over overloading the request bag; see
-[Ambient-Concepts](Ambient-Concepts.md#your-own-stores-createcontext).
+[Ambient-Concepts](Ambient-Concepts#your-own-stores-createcontext).

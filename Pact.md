@@ -2,7 +2,7 @@
 
 A barebones **authentication & authorization kernel**. Permissions are
 **BigInt bitmasks** scoped by module; tokens (JWT + HMAC) are delegated to
-[`@tundralibs/crypt`](crypt.md); identity data stays **yours** —
+[`@tundralibs/crypt`](crypt); identity data stays **yours** —
 PACT owns no user, group, or session storage. You plug in hooks (a group
 resolver, a revocation check, login strategies) and PACT evaluates,
 orchestrates, and emits events.
@@ -21,7 +21,7 @@ else:
   BigInt masks. Per-instance / ownership / attribute rules ("edit _this_
   post") are app logic, not PACT.
 - **Crypto** (JWT, HMAC, hashing, key derivation) is 100%
-  [`@tundralibs/crypt`](crypt.md). PACT just holds the
+  [`@tundralibs/crypt`](crypt). PACT just holds the
   secret/algorithm once and binds permissions into tokens.
 - **Data** (users, groups, sessions, revocation lists) is yours — supplied
   through hooks. There is no schema, adapter, or migration.
@@ -30,12 +30,12 @@ else:
 
 | Topic                                       | Description                                                             |
 | ------------------------------------------- | ----------------------------------------------------------------------- |
-| [Authorization](Pact-Authorization.md) | BigInt bitmask permissions — modules, grants, `can`/`assert`, mask math |
-| [Groups](Pact-Groups.md)               | Group-resolver hook, cache + sync, OR semantics, grants wire codec      |
-| [Tokens](Pact-Tokens.md)               | JWT issue/verify/refresh + HMAC request signing (via crypt)             |
-| [API Keys](Pact-ApiKeys.md)            | Self-contained key/secret minting + constant-time verify                |
-| [Login & OAuth](Pact-OAuth.md)         | Credential strategies + an in-house OAuth2/PKCE client (7 providers)    |
-| [Errors & Events](Pact-Errors.md)      | Error classes, stable codes, and the event map                          |
+| [Authorization](Pact-Authorization) | BigInt bitmask permissions — modules, grants, `can`/`assert`, mask math |
+| [Groups](Pact-Groups)               | Group-resolver hook, cache + sync, OR semantics, grants wire codec      |
+| [Tokens](Pact-Tokens)               | JWT issue/verify/refresh + HMAC request signing (via crypt)             |
+| [API Keys](Pact-ApiKeys)            | Self-contained key/secret minting + constant-time verify                |
+| [Login & OAuth](Pact-OAuth)         | Credential strategies + an in-house OAuth2/PKCE client (7 providers)    |
+| [Errors & Events](Pact-Errors)      | Error classes, stable codes, and the event map                          |
 
 ## Installation
 
@@ -129,22 +129,22 @@ await pact.verifyAPIKey(presented, stored.secretHash); // boolean
 - **Bitmask authorization** — `module × action` checks over unbounded
   BigInt masks (`can` / `canAny` / `canAll` / `assert`), mask math, and an
   optional module catalog that turns typos into thrown errors. See
-  [Authorization](Pact-Authorization.md).
+  [Authorization](Pact-Authorization).
 - **Groups without group management** — a `groupResolver` hook feeds a
   cache that ORs a principal's group grants and re-syncs on demand or on a
-  timer. See [Groups](Pact-Groups.md).
+  timer. See [Groups](Pact-Groups).
 - **Tokens via crypt** — JWT issue/verify/refresh with the algorithm
   pinned (HS\*/RS\*), `iss`/`aud` enforcement, a verify-time `isRevoked`
   seam, plus HMAC request signing (HKDF-domain-separated from the JWT
-  key). See [Tokens](Pact-Tokens.md).
+  key). See [Tokens](Pact-Tokens).
 - **Self-contained API keys** — mint `_ak_`/`_sk_` pairs; store only the
-  hash; verify in constant time. See [API Keys](Pact-ApiKeys.md).
+  hash; verify in constant time. See [API Keys](Pact-ApiKeys).
 - **Login seam + OAuth** — named credential strategies plus an in-house
   OAuth2 auth-code + PKCE client with 7 provider presets, zero external
   dependencies. Providers with no userinfo endpoint (Apple, bare `oidc`)
   get their `id_token` signature-checked against the provider's JWKS —
   cached, rotation-aware, algorithm pinned to the key.
-  See [Login & OAuth](Pact-OAuth.md).
+  See [Login & OAuth](Pact-OAuth).
 - **Events everywhere** — `granted`/`denied`, `issue`/`verify`/
   `verifyFailed`/`refresh`/`revoked` (a successful refresh also fires
   `verify`), `sync`/`syncFailed`, `login`/`loginFailed`,
@@ -156,7 +156,7 @@ await pact.verifyAPIKey(presented, stored.secretHash); // boolean
   `_on<Event>` option that is not a function (an unset optional hook) is
   ignored instead of registered, and `emitSync()` still awaits listeners in
   turn and surfaces their rejections to its caller.
-  See [Errors & Events](Pact-Errors.md).
+  See [Errors & Events](Pact-Errors).
 
 ## Observability
 
@@ -167,11 +167,11 @@ request-scoped apps:
 
 - After a successful `verify`/`login`, put the principal on the request
   bag — `ambient.set('userId', principal)` — and every subsequent log line
-  in that request carries it ([ambient](Ambient.md)).
+  in that request carries it ([ambient](Ambient)).
 - Give slogger a `contextProvider` so ids arrive on every record
   automatically — the request bag plus live trace identity via
   `tracer.logContext`. See
-  [Slogger-Correlation](Slogger-Correlation.md).
+  [Slogger-Correlation](Slogger-Correlation).
 
 With both in place, a `denied` event logged from an audit hook already
 carries `correlationId`, `userId`, and the active trace — no argument

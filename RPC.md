@@ -965,7 +965,7 @@ that primitive supports. Today that means:
   conformance test harness
 - [Extending](https://github.com/TundraSoft/TundraLibs/blob/main/packages/rpc/docs/Rpc-Extending.md) — the override surface,
   pattern subscribe via subclass, custom frame inspection
-- [Tracing middleware](Tracer-Recipes.md#radrouter--rpc) —
+- [Tracing middleware](Tracer-Recipes#radrouter--rpc) —
   ready-made `@tundralibs/tracer` middleware for RPC's generic chain
   (a span per message, parented from inbound `traceparent`)
 - [Examples](examples/) — runnable demos

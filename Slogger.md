@@ -64,15 +64,15 @@ to run external processes for everything else. Pino is meaningfully
 faster on the JSON-only hot path — pick the model that matches your
 deployment.
 
-See [docs/Slogger-Performance.md](Slogger-Performance.md) for the
+See [docs/Slogger-Performance.md](Slogger-Performance) for the
 honest per-call cost breakdown.
 
 ## Modules
 
 | Module                                         | Description                                 | Documentation                            |
 | ---------------------------------------------- | ------------------------------------------- | ---------------------------------------- |
-| [Formatters](Slogger-Formatters.md) | JSON, string, and masking formatters        | [Docs](Slogger-Formatters.md) |
-| [Handlers](Slogger-Handlers.md)       | Console, File, HTTP, and Blackhole handlers | [Docs](Slogger-Handlers.md)     |
+| [Formatters](Slogger-Formatters) | JSON, string, and masking formatters        | [Docs](Slogger-Formatters) |
+| [Handlers](Slogger-Handlers)       | Console, File, HTTP, and Blackhole handlers | [Docs](Slogger-Handlers)     |
 
 ## Installation
 
@@ -308,7 +308,7 @@ rather than passing a fresh arrow to each `createSlogger` call.
 For trace ids, `tracer` (>= 0.4) ships the bound adapter for this seam —
 `contextProvider: tracer.logContext` — emitting the canonical keys
 `otelLogFormatter` hoists into first-class OTel fields. The full correlation
-story is in [Slogger-Correlation](Slogger-Correlation.md).
+story is in [Slogger-Correlation](Slogger-Correlation).
 
 ## Core API
 
@@ -427,16 +427,16 @@ the collected failures as a single `SloggerFinalizeError`.
 
 ## Documentation
 
-- [Formatters](Slogger-Formatters.md) - All available formatters
-- [Handlers](Slogger-Handlers.md) - All available handlers
-- [Configuration](Slogger-Configuration.md) - Detailed configuration guide
-- [Performance](Slogger-Performance.md) - Performance optimization guide
-- [Security](Slogger-Security.md) - Security and data masking
-- [Examples](Slogger-Examples.md) - Common usage patterns
-- [Migration](Slogger-Migration.md) - Migration from other loggers
-- [Recipes](Slogger-Recipes.md) - Custom handlers to build per-vendor
+- [Formatters](Slogger-Formatters) - All available formatters
+- [Handlers](Slogger-Handlers) - All available handlers
+- [Configuration](Slogger-Configuration) - Detailed configuration guide
+- [Performance](Slogger-Performance) - Performance optimization guide
+- [Security](Slogger-Security) - Security and data masking
+- [Examples](Slogger-Examples) - Common usage patterns
+- [Migration](Slogger-Migration) - Migration from other loggers
+- [Recipes](Slogger-Recipes) - Custom handlers to build per-vendor
   (webhooks, queues, DB sinks)
-- [Correlation](Slogger-Correlation.md) - Logs that know their request and
+- [Correlation](Slogger-Correlation) - Logs that know their request and
   their trace: contextProvider + ambient + tracer + the OTel formatter
 
 ## License

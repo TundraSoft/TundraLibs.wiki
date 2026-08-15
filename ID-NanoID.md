@@ -630,13 +630,13 @@ const id = nanoID();
 
 ## Related Documentation
 
-- [ObjectID](ID-ObjectID.md) - MongoDB-compatible 12-byte identifiers
-- [ULID](ID-ULID.md) - Sortable, timestamp-based IDs
-- [SequenceID](ID-SequenceID.md) - Sequential IDs with timestamp and counter
-- [SimpleID](ID-SimpleID.md) - Lightweight random string generator
-- [Comparison Guide](ID-Comparison.md) - Compare all ID generators
-- [Performance](ID-Performance.md) - Benchmarks and optimization
+- [ObjectID](ID-ObjectID) - MongoDB-compatible 12-byte identifiers
+- [ULID](ID-ULID) - Sortable, timestamp-based IDs
+- [SequenceID](ID-SequenceID) - Sequential IDs with timestamp and counter
+- [SimpleID](ID-SimpleID) - Lightweight random string generator
+- [Comparison Guide](ID-Comparison) - Compare all ID generators
+- [Performance](ID-Performance) - Benchmarks and optimization
 
 ---
 
-[← Back to ID](ID.md)
+[← Back to ID](ID)

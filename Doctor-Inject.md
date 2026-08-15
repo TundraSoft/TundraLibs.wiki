@@ -29,7 +29,7 @@ const db = inject('Database', 'req-42'); // SCOPED resolution
 
 `VialRegistry` is the token → type map `inject` is typed against. It ships
 **empty**; you populate it by augmenting the module — either with
-[`@tundralibs/doctor/build`](Doctor-Build.md) or by hand:
+[`@tundralibs/doctor/build`](Doctor-Build) or by hand:
 
 ```typescript
 declare module '@tundralibs/doctor' {
@@ -55,9 +55,9 @@ const config = Doctor.dispenseByName<Config>('Config');
 
 ## Throws
 
-- [`UnregisteredVialError`](Doctor-Errors.md#unregisteredvialerror) —
+- [`UnregisteredVialError`](Doctor-Errors#unregisteredvialerror) —
   when no vial is registered under the token at runtime.
-- [`ScopeRequiredError`](Doctor-Errors.md#scoperequirederror) —
+- [`ScopeRequiredError`](Doctor-Errors#scoperequirederror) —
   propagated when the resolved vial is `SCOPED` and no `scope` was given.
 
 ## Caveats
@@ -71,10 +71,10 @@ The token **is** the class name, so:
 
 ## See also
 
-- [build](Doctor-Build.md) — generate the `VialRegistry` from your `@Vial`
+- [build](Doctor-Build) — generate the `VialRegistry` from your `@Vial`
   classes
-- [@Vial](Doctor-Vial.md) — registers the classes `inject` resolves
+- [@Vial](Doctor-Vial) — registers the classes `inject` resolves
 
 ---
 
-[← Back to Doctor](Doctor.md)
+[← Back to Doctor](Doctor)

@@ -147,13 +147,13 @@ const signature = await pact.sign(body, key.secret);
 const valid = await pact.verify(body, signature, key.secret);
 ```
 
-See [Tokens](Pact-Tokens.md) for the full `sign()` / `verify()` and JWT
+See [Tokens](Pact-Tokens) for the full `sign()` / `verify()` and JWT
 surface.
 
 ## Related
 
-- [Tokens](Pact-Tokens.md) — JWT issue/verify/refresh and HMAC request signing with `sign()` / `verify()`.
+- [Tokens](Pact-Tokens) — JWT issue/verify/refresh and HMAC request signing with `sign()` / `verify()`.
 
 ---
 
-[← Back to Pact](Pact.md)
+[← Back to Pact](Pact)

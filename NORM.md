@@ -1,7 +1,7 @@
 # NORM
 
-A typed, cross-runtime ORM built on [OQL](OQL.md) and
-[@tundralibs/drivers](drivers.md) — one schema declaration
+A typed, cross-runtime ORM built on [OQL](OQL) and
+[@tundralibs/drivers](drivers) — one schema declaration
 drives your types, validation, migrations, and **at-rest column
 encryption**, across PostgreSQL, MariaDB/MySQL, SQLite, and MongoDB —
 and, on edge runtimes, Neon, Turso, and Cloudflare D1 over HTTP.
@@ -17,7 +17,7 @@ NORM derives:
 
 - **Types** — `RowOf`, `InsertOf`, `UpdateOf`, typed projections and
   filters, with no codegen step.
-- **Validation** — a generated [Guardian](Guardian.md) runs
+- **Validation** — a generated [Guardian](Guardian) runs
   before any SQL; bad input is a typed error, not a database error.
 - **Migrations** — snapshot-based, with a table-rebuild engine, drift
   detection, reviewable per-dialect SQL plans, and a multi-machine
@@ -217,7 +217,7 @@ const Profiles = Entity('profiles', {
 number of schemas into one typed database handle, resolving foreign
 keys across schema boundaries.
 
-See **[Schema definition](NORM-Schema.md)** for the full builder
+See **[Schema definition](NORM-Schema)** for the full builder
 reference, relations, hooks, and validators.
 
 ## Querying
@@ -248,7 +248,7 @@ relation refs (`'@Profile.@bio'`). Filtering _through_ a to-many
 relation that isn't projected is lifted into a correlated `EXISTS`
 subquery, so it never fans out.
 
-See **[Querying](NORM-Querying.md)** for filters, typed
+See **[Querying](NORM-Querying)** for filters, typed
 projections, relations, aggregates, and pagination.
 
 ## At-rest encryption
@@ -279,7 +279,7 @@ password digest, never the plaintext). `Column.mask(source, fn)` is a
 virtual column computed after decryption — never stored, never sent to
 SQL.
 
-See **[Security](NORM-Security.md)** for encryption, digest
+See **[Security](NORM-Security)** for encryption, digest
 columns, masks, and the crypto override hooks.
 
 ## Migrations
@@ -307,7 +307,7 @@ silent. `apply()` refuses to run a plan whose hash doesn't match the
 reviewed `.sql` artifact, and takes a server-side advisory lock so two
 CI runners can't migrate concurrently.
 
-See **[Migrations](NORM-Migrations.md)** for the full workflow,
+See **[Migrations](NORM-Migrations)** for the full workflow,
 rename hints, the rebuild engine, and stored plans.
 
 ## Scoping (multi-tenant / default filters)
@@ -335,7 +335,7 @@ carries no `WHERE` and would wipe every tenant. A scope column an
 entity doesn't have is gracefully skipped (that entity is queried
 unscoped), so one handle spans a mixed registry. The applied scope
 rides `result.scoped` for auditing. Scopes are equality-only. See
-**[Scoping](NORM-Scoping.md)**.
+**[Scoping](NORM-Scoping)**.
 
 ## Transactions & escape hatches
 
@@ -407,7 +407,7 @@ Events give you _flat_ observability — per-operation `call` and per-query
 queries it caused), configure a `witness`: every repo operation and `raw()`
 runs through it, so a tracer's active span is open while the driver events
 fire, and their spans parent to it automatically via
-[ambient](Ambient.md).
+[ambient](Ambient).
 
 ```typescript ignore
 const norm = new Norm({ engine, secret, witness: tracer.wrap });
@@ -454,15 +454,15 @@ not exposed. ³ Correlated subqueries have no MongoDB find-filter form.
 
 ## Guides
 
-- **[How-To Guide](NORM-Guide.md)** — build a real app end to end.
-- **[Schema definition](NORM-Schema.md)** — columns, entities,
+- **[How-To Guide](NORM-Guide)** — build a real app end to end.
+- **[Schema definition](NORM-Schema)** — columns, entities,
   relations, hooks, validators.
-- **[Querying](NORM-Querying.md)** — filters, projections,
+- **[Querying](NORM-Querying)** — filters, projections,
   relations, aggregates, pagination.
-- **[Security](NORM-Security.md)** — encryption, digests, masks.
-- **[Migrations](NORM-Migrations.md)** — the `Migrator` workflow.
-- **[Scoping](NORM-Scoping.md)** — tenant scoping & default filters.
-- **[Errors](NORM-Errors.md)** — the error classes and every stable
+- **[Security](NORM-Security)** — encryption, digests, masks.
+- **[Migrations](NORM-Migrations)** — the `Migrator` workflow.
+- **[Scoping](NORM-Scoping)** — tenant scoping & default filters.
+- **[Errors](NORM-Errors)** — the error classes and every stable
   `NormErrorCode`.
 
 ## License

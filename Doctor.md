@@ -27,12 +27,12 @@ The registry is a process-wide singleton exported as
 | Module       | Description                                               | Documentation                                |
 | ------------ | --------------------------------------------------------- | -------------------------------------------- |
 | `Doctor`     | Process-wide injector instance (register, resolve, treat) | This page                                    |
-| `inject`     | Resolve a vial by token (class name), import-free         | [Doctor-Inject](Doctor-Inject.md)       |
-| `@Vial`      | Class decorator — registers the class                     | [Doctor-Vial](Doctor-Vial.md)           |
-| `@Dose`      | Property decorator — marks injectable                     | [Doctor-Dose](Doctor-Dose.md)           |
-| `@Inoculate` | Class decorator — auto-inject on `new`                    | [Doctor-Inoculate](Doctor-Inoculate.md) |
-| `./build`    | Codegen (Deno-only) — `VialRegistry` from `@Vial` classes | [Doctor-Build](Doctor-Build.md)         |
-| `./errors`   | `DoctorError`, `UnregisteredVialError`, ...               | [Doctor-Errors](Doctor-Errors.md)     |
+| `inject`     | Resolve a vial by token (class name), import-free         | [Doctor-Inject](Doctor-Inject)       |
+| `@Vial`      | Class decorator — registers the class                     | [Doctor-Vial](Doctor-Vial)           |
+| `@Dose`      | Property decorator — marks injectable                     | [Doctor-Dose](Doctor-Dose)           |
+| `@Inoculate` | Class decorator — auto-inject on `new`                    | [Doctor-Inoculate](Doctor-Inoculate) |
+| `./build`    | Codegen (Deno-only) — `VialRegistry` from `@Vial` classes | [Doctor-Build](Doctor-Build)         |
+| `./errors`   | `DoctorError`, `UnregisteredVialError`, ...               | [Doctor-Errors](Doctor-Errors)     |
 | `./types`    | `Prescription`, `Vial`, `VialModes`                       | —                                            |
 | `./examples` | Runnable multi-file example                               | [examples/](examples/)                       |
 
@@ -80,7 +80,7 @@ Node/Bun.
 
 `@Dose()` only works on toolchains that emit decorator metadata. Without it the
 decorator throws
-[`MissingDesignTypeError`](Doctor-Errors.md#missingdesigntypeerror):
+[`MissingDesignTypeError`](Doctor-Errors#missingdesigntypeerror):
 
 | Toolchain                            | Works | How                               |
 | ------------------------------------ | ----- | --------------------------------- |
@@ -93,7 +93,7 @@ JSR consumers get the same rule: Deno reads the source, while Node/Bun get the
 transpiled package — every runtime must still emit metadata for **its own**
 decorated classes.
 
-The token-based [`inject`](Doctor-Inject.md) API does not read
+The token-based [`inject`](Doctor-Inject) API does not read
 `design:type`, so it is unaffected by the esbuild/`tsx` limitation (it still
 needs `experimentalDecorators` for `@Vial`).
 
@@ -137,7 +137,7 @@ from a SINGLETON is a captive-dependency hazard, though: the
 singleton is built exactly once, under whichever scope its first
 resolution happens to carry — with no scope in flight that first
 resolution throws
-[`ScopeRequiredError`](Doctor-Errors.md#scoperequirederror),
+[`ScopeRequiredError`](Doctor-Errors#scoperequirederror),
 and otherwise that scope's instance stays captive in the singleton
 for its whole lifetime. SCOPED resolutions themselves always require
 a scope — asking for a SCOPED vial without one throws the same
@@ -158,7 +158,7 @@ Two ways to attach a scope to a class:
   `ScopeRequiredError` under a bare `@Inoculate()`. A `@Dose`-adding
   level with no `@Inoculate` makes `new` all-or-nothing (never a silent
   half-injection)
-  (see [@Inoculate → Subclassing](Doctor-Inoculate.md#subclassing)).
+  (see [@Inoculate → Subclassing](Doctor-Inoculate#subclassing)).
 - **Per-call override** — `Doctor.resolve(MyClass, 'req-42')`
   constructs and treats with a caller-supplied scope.
   `Doctor.resolve` works on plain classes, on `@Inoculate`d
@@ -216,7 +216,7 @@ exported from `deno.json` only (not `package.json`). The registry file it
 emits is plain type declarations, consumed unchanged on every runtime.
 
 The token is the class name, so names must be unique and survive minification.
-See [inject](Doctor-Inject.md) and [build](Doctor-Build.md) for the
+See [inject](Doctor-Inject) and [build](Doctor-Build) for the
 full API and caveats.
 
 ## Examples
@@ -259,12 +259,12 @@ walkthrough and expected output. The CLI tool's walkthrough is at
 
 ## Related Documentation
 
-- [inject](Doctor-Inject.md) — resolve a vial by token, import-free
-- [build](Doctor-Build.md) — generate the `VialRegistry` from `@Vial` classes
-- [@Vial](Doctor-Vial.md) — registration decorator
-- [@Dose](Doctor-Dose.md) — property decorator
-- [@Inoculate](Doctor-Inoculate.md) — class decorator
-- [Errors](Doctor-Errors.md) — error classes and matching strategies
+- [inject](Doctor-Inject) — resolve a vial by token, import-free
+- [build](Doctor-Build) — generate the `VialRegistry` from `@Vial` classes
+- [@Vial](Doctor-Vial) — registration decorator
+- [@Dose](Doctor-Dose) — property decorator
+- [@Inoculate](Doctor-Inoculate) — class decorator
+- [Errors](Doctor-Errors) — error classes and matching strategies
 - [web-app example](examples/web-app/) — per-request scoping via `Doctor.resolve`
 - [cli-tool example](examples/cli-tool/) — `@Inoculate()` for one-shot CLIs
 

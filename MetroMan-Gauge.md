@@ -18,7 +18,7 @@ freely.
 
 Reach for `Gauge` when the value can go both up and down — queue
 depth, in-flight connections, memory in use, temperature. For
-monotonically-increasing counts, use [Counter](MetroMan-Counter.md).
+monotonically-increasing counts, use [Counter](MetroMan-Counter).
 
 ## Quick Start
 
@@ -93,4 +93,4 @@ queue_depth{priority="high"} 1
 
 ---
 
-[← Back to MetroMan](MetroMan.md)
+[← Back to MetroMan](MetroMan)
