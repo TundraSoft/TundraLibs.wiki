@@ -20,20 +20,20 @@ published to [JSR](https://jsr.io) under the `@tundralibs` scope.
 - **[compat](compat)** — Compatibility layer smoothing API differences across Deno, Bun, and Node.js
 - **[Cronus](Cronus)** — Cross-runtime minute-resolution cron scheduler — tick-and-match (impossible expressions never crash), per-job overlap prevention, cron/run-once/run-now triggers.
 - **[crypt](crypt)** — Cross-runtime cryptography — hashing, AES/RSA encryption, HMAC/RSA signing, JWT, OTP, key derivation, and secure random
-- **[Doctor](Doctor)** — Decorator-driven dependency injection with Singleton, Scoped, and Transient vial lifecycles. The Doctor prescribes vials, dispenses doses, and treats patients.
-- **[drivers](drivers)** — Cross-runtime connection drivers for SQL (PostgreSQL, MariaDB/MySQL, SQLite), MongoDB, Redis, and Memcached
+- **[Doctor](Doctor)** — Lightweight dependency injection with Singleton, Scoped, and Transient vial lifecycles — TC39 decorators, typed inject() tokens, no reflect-metadata. The Doctor prescribes vials and dispenses them on demand.
+- **[drivers](drivers)** — Cross-runtime connection drivers for SQL (PostgreSQL, MariaDB/MySQL, SQLite), MongoDB, Redis, and Memcached — plus edge/serverless HTTP dialects (Neon, Turso, Cloudflare D1)
 - **[Guardian](Guardian)** — Schema validation for TypeScript — strict at compile time, forgiving at API boundaries
-- **[ID](ID)** — Cross-runtime ID generators — CUID/CUID2, ULID, MongoDB ObjectID, and sequential/simple IDs
+- **[ID](ID)** — Cross-runtime ID generators — NanoID, CUID/CUID2, ULID, MongoDB ObjectID, and sequential/simple IDs
 - **[MetroMan](MetroMan)** — Prometheus-compatible in-process metrics: Counter, Gauge, Histogram, Summary, and a central registry (MetroMan).
 - **[NORM](NORM)** — Typed, cross-runtime ORM over OQL and drivers — one schema drives types, validation, relations, migrations, and at-rest column encryption
-- **[OQL](OQL)** — Object Query Language - Type-safe, database-agnostic query definitions
+- **[OQL](OQL)** — Object Query Language — type-safe, database-agnostic query definitions
 - **[Pact](Pact)** — Permissions, Authentication, Control & Tokens — a barebones auth kernel with BigInt-bitmask authorization, JWT/HMAC tokens, and pluggable identity hooks
 - **[RadRouter](RadRouter)** — Compressed radix-tree HTTP router — typed parameters, greedy patterns, versioned endpoints, generic middleware
 - **[RESTler](RESTler)** — Cross-runtime REST API client base class for building typed per-vendor SDKs on Deno, Bun, and Node.js
 - **[RPC](RPC)** — Remote Procedure Call + pub/sub framework over WebSocket — typed request/response, channels, middleware, and pluggable adapters
-- **[Slogger](Slogger)** — Cross-runtime structured logging that fans one record out to many formats in-process — console, JSON, syslog, file, HTTP, TCP
+- **[Slogger](Slogger)** — Cross-runtime structured logging that fans one record out to many formats in-process — console, JSON, syslog, file, HTTP, TCP, or any custom handler
 - **[Tracer](Tracer)** — Cross-runtime distributed tracing — W3C Trace Context propagation, automatic span nesting via ambient async context, pluggable samplers and exporters
-- **[utils](utils)** — Core TypeScript building blocks — the typed Options + Events base class, BaseError, and shared helpers (config/env, memoize, IP/subnet, free-port)
+- **[utils](utils)** — Core TypeScript building blocks — the typed Options + Events base class, BaseError, Singleton, and shared helpers (config/env, memoize, IP/subnet, free-port)
 
 <!-- workspace:packages:end -->
 
