@@ -630,7 +630,7 @@ const id = nanoID();
 
 ## Related Documentation
 
-- [ObjectID](ID-ObjectID) - MongoDB-compatible 12-byte identifiers
+- [ObjectID](ID-ObjectID) - MongoDB-style 26-char mixed-radix identifiers
 - [ULID](ID-ULID) - Sortable, timestamp-based IDs
 - [SequenceID](ID-SequenceID) - Sequential IDs with timestamp and counter
 - [SimpleID](ID-SimpleID) - Lightweight random string generator
