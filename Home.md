@@ -20,7 +20,7 @@ published to [JSR](https://jsr.io) under the `@tundralibs` scope.
 - **[compat](compat)** — Compatibility layer smoothing API differences across Deno, Bun, and Node.js
 - **[Cronus](Cronus)** — Cross-runtime minute-resolution cron scheduler — tick-and-match (impossible expressions never crash), per-job overlap prevention, cron/run-once/run-now triggers.
 - **[crypt](crypt)** — Cross-runtime cryptography — hashing, AES/RSA encryption, HMAC/RSA signing, JWT, OTP, key derivation, and secure random
-- **[Doctor](Doctor)** — Lightweight dependency injection with Singleton, Scoped, and Transient vial lifecycles — TC39 decorators, typed inject() tokens, no reflect-metadata. The Doctor prescribes vials and dispenses them on demand.
+- **[Doctor](Doctor)** — Lightweight dependency injection with Singleton, Scoped, and Transient vial lifecycles — TC39 decorators, typed inject() tokens, no reflect-metadata
 - **[drivers](drivers)** — Cross-runtime connection drivers for SQL (PostgreSQL, MariaDB/MySQL, SQLite), MongoDB, Redis, and Memcached — plus edge/serverless HTTP dialects (Neon, Turso, Cloudflare D1)
 - **[Guardian](Guardian)** — Schema validation for TypeScript — strict at compile time, forgiving at API boundaries
 - **[ID](ID)** — Cross-runtime ID generators — NanoID, CUID/CUID2, ULID, MongoDB ObjectID, and sequential/simple IDs
