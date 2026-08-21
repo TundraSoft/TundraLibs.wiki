@@ -33,7 +33,7 @@ so it runs unchanged on Workers and in the browser; wiring the
 | `Gauge`     | Up/down value (set, inc, dec)                            | [MetroMan-Gauge](MetroMan-Gauge)         |
 | `Histogram` | Bucketed distribution                                    | [MetroMan-Histogram](MetroMan-Histogram) |
 | `Summary`   | Quantile-based distribution over a sliding window        | [MetroMan-Summary](MetroMan-Summary)     |
-| `./errors`  | `MetroManError` plus `InvalidMetricOptionsError` etc.    | [MetroMan-Errors](MetroMan-Errors)     |
+| `./errors`  | `MetroManError` plus `InvalidMetricOptionsError` etc.    | [MetroMan-Errors](MetroMan-Errors)       |
 | `./types`   | `MetricOptions`, `MetricOutput`, per-metric option types | —                                                |
 
 ## Installation
