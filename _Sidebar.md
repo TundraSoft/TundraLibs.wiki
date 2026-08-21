@@ -23,6 +23,7 @@
   - [[Build|Doctor-Build]]
   - [[Errors|Doctor-Errors]]
   - [[Inject|Doctor-Inject]]
+  - [[Stock|Doctor-Stock]]
   - [[Vial|Doctor-Vial]]
 - [[drivers]]
 - [[Guardian]]
