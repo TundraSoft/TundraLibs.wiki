@@ -27,6 +27,7 @@ The `@tundralibs/compat` package provides unified APIs that work consistently ac
 | [Test](https://github.com/TundraSoft/TundraLibs/blob/main/packages/compat/docs/Compat-Test.md)                      | Testing utilities                                                  | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/compat/docs/Compat-Test.md)                |
 | [Bench](https://github.com/TundraSoft/TundraLibs/blob/main/packages/compat/docs/Compat-Bench.md)                    | Cross-runtime micro-benchmark harness                              | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/compat/docs/Compat-Bench.md)               |
 | [Fetch](https://github.com/TundraSoft/TundraLibs/blob/main/packages/compat/docs/Compat-Fetch.md)                    | HTTP client utilities                                              | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/compat/docs/Compat-Fetch.md)               |
+| [Http](https://github.com/TundraSoft/TundraLibs/blob/main/packages/compat/docs/Compat-Http.md)                      | Methods/status/text, negotiation, ranges, cookies, content-type    | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/compat/docs/Compat-Http.md)                |
 
 ## Browser / Cloudflare Workers support
 
