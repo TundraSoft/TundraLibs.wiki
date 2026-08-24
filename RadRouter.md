@@ -102,7 +102,7 @@ if (match) {
 | ---------------------------------------------------------- | ------------------------------------------------------------------------ |
 | [Patterns](RadRouter-Patterns)                     | Variable, suffix-literal, and greedy patterns; matching priority         |
 | [Routing](RadRouter-Routing)                       | Versioned endpoints, case sensitivity, slash handling                    |
-| [API](RadRouter-API)                               | Full reference: constructor, registration, lookup, maintenance           |
+| [API](RadRouter-API)                               | Full reference: constructor, registration, lookup, maintenance, errors   |
 | [Wire-up](RadRouter-WireUp)                        | Integration with `compat/webserver`, Express, Oak                        |
 | [Performance](RadRouter-Performance)               | Benchmarks: per-shape, case-mode, router shootout                        |
 | [Tracing](Tracer-Recipes#radrouter--rpc) | Ready-made `@tundralibs/tracer` middleware for RadRouter's generic chain |
