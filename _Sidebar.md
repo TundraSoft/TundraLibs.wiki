@@ -49,6 +49,7 @@
   - [[Histogram|MetroMan-Histogram]]
   - [[Summary|MetroMan-Summary]]
 - [[NORM]]
+  - [[Caching|NORM-Caching]]
   - [[Errors|NORM-Errors]]
   - [[Guide|NORM-Guide]]
   - [[Migrations|NORM-Migrations]]
