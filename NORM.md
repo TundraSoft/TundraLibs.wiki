@@ -572,6 +572,10 @@ not exposed. ³ Correlated subqueries have no MongoDB find-filter form.
   relations, aggregates, pagination.
 - **[Read caching](NORM-Caching)** — per-entity TTLs, per-table
   invalidation, engines, and backend-failure behavior.
+- **[Temporal tables](NORM-Temporal)** — effective-dated version
+  history, `@AsOf` point-in-time reads, scheduling.
+- **[Audit tables](NORM-Audit)** — a generated, versioned
+  replica that mirrors every write, with no change to the source table.
 - **[Security](NORM-Security)** — encryption, digests, masks.
 - **[Migrations](NORM-Migrations)** — the `Migrator` workflow.
 - **[Scoping](NORM-Scoping)** — tenant scoping & default filters.
