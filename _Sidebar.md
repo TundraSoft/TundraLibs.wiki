@@ -20,6 +20,7 @@
     - [[Syntax|Cronus-Schedule-Syntax]]
 - [[crypt]]
 - [[Doctor]]
+  - [[Container|Doctor-Container]]
   - [[Errors|Doctor-Errors]]
   - [[Inject|Doctor-Inject]]
   - [[Stock|Doctor-Stock]]

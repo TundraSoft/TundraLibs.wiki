@@ -129,6 +129,8 @@ The string token **is** the class name, so:
 - [@Vial](Doctor-Vial) — registers the classes `inject` resolves
 - [stock](Doctor-Stock) — typed labels for ready-made values and labelled
   factories
+- [containers](Doctor-Container) — what "the ambient container" `inject`
+  reads actually is
 
 ---
 
