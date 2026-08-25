@@ -23,6 +23,7 @@ The Crypt package provides battle-tested cryptographic operations using the nati
 | [JWT](https://github.com/TundraSoft/TundraLibs/blob/main/packages/crypt/JWT/Crypt-JWT.md)                      | JSON Web Token creation and verification (HS/RS/PS/ES) | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/crypt/JWT/Crypt-JWT.md)               |
 | [JWT Errors](https://github.com/TundraSoft/TundraLibs/blob/main/packages/crypt/JWT/errors/Crypt-JWT-Errors.md) | `JWTError` and its 12 stable error codes               | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/crypt/JWT/errors/Crypt-JWT-Errors.md) |
 | [OTP](https://github.com/TundraSoft/TundraLibs/blob/main/packages/crypt/OTP/Crypt-OTP.md)                      | Time-based and HMAC-based one-time passwords           | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/crypt/OTP/Crypt-OTP.md)               |
+| [CBOR](https://github.com/TundraSoft/TundraLibs/blob/main/packages/crypt/cbor/Crypt-CBOR.md)                   | Minimal CBOR decoder + COSE-key → JWK (WebAuthn)       | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/crypt/cbor/Crypt-CBOR.md)             |
 
 ## Installation
 
