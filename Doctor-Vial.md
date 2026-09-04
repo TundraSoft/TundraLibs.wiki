@@ -83,16 +83,16 @@ class RequestId {
 
 ## See in context
 
-The [order-service example](../examples/order-service/) shows each
+The [order-service example](https://github.com/TundraSoft/TundraLibs/tree/main/packages/doctor/examples/order-service) shows each
 lifecycle plus the factory hook:
 
-- [`Logger.ts`](../examples/order-service/Logger.ts) —
+- [`Logger.ts`](https://github.com/TundraSoft/TundraLibs/blob/main/packages/doctor/examples/order-service/Logger.ts) —
   `@Vial('SINGLETON')` with an `inject()` field dependency
-- [`Connection.ts`](../examples/order-service/Connection.ts) —
+- [`Connection.ts`](https://github.com/TundraSoft/TundraLibs/blob/main/packages/doctor/examples/order-service/Connection.ts) —
   `@Vial('SCOPED')`
-- [`OrderRepository.ts`](../examples/order-service/OrderRepository.ts) —
+- [`OrderRepository.ts`](https://github.com/TundraSoft/TundraLibs/blob/main/packages/doctor/examples/order-service/OrderRepository.ts) —
   `@Vial('TRANSIENT')`
-- [`wiring.ts`](../examples/order-service/wiring.ts) —
+- [`wiring.ts`](https://github.com/TundraSoft/TundraLibs/blob/main/packages/doctor/examples/order-service/wiring.ts) —
   `Doctor.prescribe(Class, { mode, factory })` for a class that
   needs constructor arguments
 

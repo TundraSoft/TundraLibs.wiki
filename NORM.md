@@ -39,7 +39,7 @@ full guide:
 - **Cross-runtime** — Deno, Bun, Node.js, Cloudflare Workers, and (six of
   seven dialects) the browser, from one codebase. See [Browser / Worker compatibility](#browser--worker-compatibility) below.
 
-See the [subscription-billing example](examples/subscription-billing/) for several of these working
+See the [subscription-billing example](https://github.com/TundraSoft/TundraLibs/tree/main/packages/norm/examples/subscription-billing) for several of these working
 together in one runnable app.
 
 ## Overview
@@ -103,11 +103,11 @@ for `sqlite`.
 | Module                          | Import                               | Description                                                                                                |
 | ------------------------------- | ------------------------------------ | ---------------------------------------------------------------------------------------------------------- |
 | Root                            | `@tundralibs/norm`                   | `Norm`, `NormDb`, repos, `Column`, `Entity`, `Schema`, `use` — plus every dialect. Server-only.            |
-| [Core](core.ts)                 | `@tundralibs/norm/core`              | The same surface with NO dialect registered — the edge/serverless entry point.                             |
-| [Definition](definition/mod.ts) | `@tundralibs/norm/definition`        | Builders, entity/schema types, doc + snapshot emitters.                                                    |
-| [Migrations](migrations/mod.ts) | `@tundralibs/norm/migrations`        | The `Migrator` — snapshot / plan / apply / rollback.                                                       |
-| [Asserts](asserts/mod.ts)       | `@tundralibs/norm/asserts`           | Validate hand-built definitions with the same rules `Entity()` uses.                                       |
-| [Engines](engines/mod.ts)       | `@tundralibs/norm/engines`           | `registerEngine` / `resolveEngineFactory` — the dialect registry.                                          |
+| [Core](https://github.com/TundraSoft/TundraLibs/blob/main/packages/norm/core.ts)                 | `@tundralibs/norm/core`              | The same surface with NO dialect registered — the edge/serverless entry point.                             |
+| [Definition](https://github.com/TundraSoft/TundraLibs/blob/main/packages/norm/definition/mod.ts) | `@tundralibs/norm/definition`        | Builders, entity/schema types, doc + snapshot emitters.                                                    |
+| [Migrations](https://github.com/TundraSoft/TundraLibs/blob/main/packages/norm/migrations/mod.ts) | `@tundralibs/norm/migrations`        | The `Migrator` — snapshot / plan / apply / rollback.                                                       |
+| [Asserts](https://github.com/TundraSoft/TundraLibs/blob/main/packages/norm/asserts/mod.ts)       | `@tundralibs/norm/asserts`           | Validate hand-built definitions with the same rules `Entity()` uses.                                       |
+| [Engines](https://github.com/TundraSoft/TundraLibs/blob/main/packages/norm/engines/mod.ts)       | `@tundralibs/norm/engines`           | `registerEngine` / `resolveEngineFactory` — the dialect registry.                                          |
 | Engine (one per dialect)        | `@tundralibs/norm/engines/<dialect>` | Side-effect module registering one dialect: `postgres`, `maria`, `sqlite`, `mongo`, `neon`, `turso`, `d1`. |
 
 ## Installation
@@ -193,7 +193,7 @@ Workers behavior is unverified; `sqlite` cannot run there at all (no
 native binding). A dialect whose module was never imported throws
 `ENGINE_NOT_REGISTERED` at construction, naming the import to add; the
 registry behind all of this
-is documented in [`engines/registry.ts`](engines/registry.ts).
+is documented in [`engines/registry.ts`](https://github.com/TundraSoft/TundraLibs/blob/main/packages/norm/engines/registry.ts).
 
 ## Quick Start
 

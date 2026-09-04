@@ -1128,6 +1128,6 @@ never a raw `TypeError`.
 - [Tracing middleware](Tracer-Recipes#radrouter--rpc) —
   ready-made `@tundralibs/tracer` middleware for RPC's generic chain
   (a span per message, parented from inbound `traceparent`)
-- [Examples](examples/) — runnable demos
+- [Examples](https://github.com/TundraSoft/TundraLibs/tree/main/packages/rpc/examples) — runnable demos
 - [`@tundralibs/compat/websocket`](https://github.com/TundraSoft/TundraLibs/blob/main/packages/compat/websocket/Compat-WebSocket.md) —
   the underlying middleware-aware WebSocket primitive this package is built on

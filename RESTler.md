@@ -948,7 +948,7 @@ validates and stores options; `defaults` are applied where `options` omit them.
 
 - [Security](https://github.com/TundraSoft/TundraLibs/blob/main/packages/restler/docs/Restler-Security.md) - The credential-redaction contract:
   what's covered, what isn't, and extending it for a vendor-specific header
-- [Examples](examples/) - A runnable, end-to-end vendor client (auth +
+- [Examples](https://github.com/TundraSoft/TundraLibs/tree/main/packages/restler/examples) - A runnable, end-to-end vendor client (auth +
   response handling + events + error mapping)
 
 ## License

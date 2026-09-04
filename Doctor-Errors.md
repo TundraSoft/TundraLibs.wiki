@@ -135,7 +135,7 @@ class B {
 - `vialName: string` — Name of the vial whose resolution
   re-entered while it was already being resolved.
 
-The [order-service example](../examples/order-service/) breaks a real
+The [order-service example](https://github.com/TundraSoft/TundraLibs/tree/main/packages/doctor/examples/order-service) breaks a real
 cycle with a lazy getter — `AuditTrail.orders` reaches back to the
 `OrderService` that eagerly injects it. Make that getter an eager field
 and the boot-time `checkup()` throws this error.
@@ -177,12 +177,12 @@ variant-specific data — there is no error-code table.
 
 ## See in context
 
-The [order-service example](../examples/order-service/) throws only
+The [order-service example](https://github.com/TundraSoft/TundraLibs/tree/main/packages/doctor/examples/order-service) throws only
 `ScopeRequiredError` in its happy path (step 4 of `main.ts` dispenses the
 SCOPED `Connection` with no scope, on purpose). Provoke the others by:
 
 - Dropping `Doctor.stock(CONFIG, …)` from
-  [`wiring.ts`](../examples/order-service/wiring.ts) →
+  [`wiring.ts`](https://github.com/TundraSoft/TundraLibs/blob/main/packages/doctor/examples/order-service/wiring.ts) →
   `UnregisteredVialError` from `checkup()` when the logger is built.
 - Calling `Doctor.prescribe(PaymentGateway, …)` twice in `wiring.ts` →
   `DuplicateVialError`.

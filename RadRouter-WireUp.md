@@ -63,7 +63,7 @@ const server = new WebServer<unknown>('API', {
 await server.start();
 ```
 
-See [`examples/`](../examples/) for runnable variants.
+See [`examples/`](https://github.com/TundraSoft/TundraLibs/tree/main/packages/radrouter/examples) for runnable variants.
 
 ## With Express
 
@@ -114,7 +114,7 @@ express().use(radHandler).listen(8080);
 Captured params land on `match.params` — the adapter stashes them on
 `req.radParams` because Express owns `req.params` itself.
 
-Full runnable file: [`examples/with-express.ts`](../examples/with-express.ts).
+Full runnable file: [`examples/with-express.ts`](https://github.com/TundraSoft/TundraLibs/blob/main/packages/radrouter/examples/with-express.ts).
 
 ## With Oak
 
@@ -162,7 +162,7 @@ app.use(radHandler);
 await app.listen({ port: 8080 });
 ```
 
-Full runnable file: [`examples/with-oak.ts`](../examples/with-oak.ts).
+Full runnable file: [`examples/with-oak.ts`](https://github.com/TundraSoft/TundraLibs/blob/main/packages/radrouter/examples/with-oak.ts).
 
 ## Middleware chain composition
 
@@ -222,17 +222,17 @@ request. Each probe is constant-time relative to path length.
 
 ## More examples
 
-- [`examples/basic.ts`](../examples/basic.ts) — quick start with one
+- [`examples/basic.ts`](https://github.com/TundraSoft/TundraLibs/blob/main/packages/radrouter/examples/basic.ts) — quick start with one
   typed middleware
-- [`examples/versioned-api.ts`](../examples/versioned-api.ts) —
+- [`examples/versioned-api.ts`](https://github.com/TundraSoft/TundraLibs/blob/main/packages/radrouter/examples/versioned-api.ts) —
   multiple API versions sharing the same router
-- [`examples/static-assets.ts`](../examples/static-assets.ts) —
+- [`examples/static-assets.ts`](https://github.com/TundraSoft/TundraLibs/blob/main/packages/radrouter/examples/static-assets.ts) —
   greedy-suffix mount for file trees
-- [`examples/with-webserver.ts`](../examples/with-webserver.ts) —
+- [`examples/with-webserver.ts`](https://github.com/TundraSoft/TundraLibs/blob/main/packages/radrouter/examples/with-webserver.ts) —
   canonical wire-up against `@tundralibs/compat/webserver`
-- [`examples/with-express.ts`](../examples/with-express.ts) —
+- [`examples/with-express.ts`](https://github.com/TundraSoft/TundraLibs/blob/main/packages/radrouter/examples/with-express.ts) —
   Express 4/5 integration via an adapter middleware
-- [`examples/with-oak.ts`](../examples/with-oak.ts) — Oak integration
+- [`examples/with-oak.ts`](https://github.com/TundraSoft/TundraLibs/blob/main/packages/radrouter/examples/with-oak.ts) — Oak integration
   (Deno), with captured params on `ctx.state.radParams`
 
 ---

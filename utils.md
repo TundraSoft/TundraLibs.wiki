@@ -28,7 +28,7 @@ methods and getters; `Once` is method-only — decorating a getter with
 case. `Singleton` is also available as its own subpath import
 (`@tundralibs/utils/Singleton`) for consumers who only need it.
 
-See [`examples/connection-pool/`](examples/connection-pool/) for a
+See [`examples/connection-pool/`](https://github.com/TundraSoft/TundraLibs/tree/main/packages/utils/examples/connection-pool) for a
 small runnable app that composes `Options`, `Events`, `BaseError`, and
 `Singleton` — the four core pieces — into one class.
 

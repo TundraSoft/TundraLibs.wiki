@@ -261,7 +261,7 @@ to warm). Returns the number of singletons dispensed.
 
 See it catch a real missing dependency, then pass once the
 dependency registers, in the
-[order-service example](examples/order-service/) (`wiring.ts`).
+[order-service example](https://github.com/TundraSoft/TundraLibs/tree/main/packages/doctor/examples/order-service) (`wiring.ts`).
 
 ## Vials with constructor arguments
 
@@ -400,12 +400,12 @@ parent) in [containers](Doctor-Container).
 | `./decorators`                             | `Vial` decorator (same export as root, narrower import)      | [Doctor-Vial](Doctor-Vial)           |
 | `./errors`                                 | `DoctorError`, `UnregisteredVialError`, ...                  | [Doctor-Errors](Doctor-Errors)     |
 | `./types`                                  | `Vial`, `VialModes`, `VialOptions`, `Label`, `StockOptions`  | —                                            |
-| `./examples`                               | The runnable order-service example                           | [examples/](examples/order-service/)         |
+| `./examples`                               | The runnable order-service example                           | [examples/](https://github.com/TundraSoft/TundraLibs/tree/main/packages/doctor/examples/order-service)         |
 
 ## Example
 
 One runnable, multi-file app under
-[`packages/doctor/examples/order-service/`](examples/order-service/) covers
+[`packages/doctor/examples/order-service/`](https://github.com/TundraSoft/TundraLibs/tree/main/packages/doctor/examples/order-service) covers
 every idea on this page: typed labels stocked at boot, a factory-prescribed
 vial, SINGLETON / SCOPED / TRANSIENT lifecycles, the ambient operation
 scope via `Doctor.resolve(Handler, scope)` + `discharge`, a lazy getter
@@ -425,7 +425,7 @@ node --import tsx packages/doctor/examples/order-service/main.ts
 - [@Vial](Doctor-Vial) — registration decorator
 - [containers](Doctor-Container) — child containers + async-host bridging
 - [Errors](Doctor-Errors) — error classes and matching strategies
-- [order-service example](examples/order-service/) — every idea above in one runnable app
+- [order-service example](https://github.com/TundraSoft/TundraLibs/tree/main/packages/doctor/examples/order-service) — every idea above in one runnable app
 
 ## License
 

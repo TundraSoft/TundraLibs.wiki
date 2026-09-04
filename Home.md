@@ -165,4 +165,4 @@ package). Contributors never bump versions by hand.
 
 ## License
 
-[MIT](LICENSE)
+[MIT](https://github.com/TundraSoft/TundraLibs/blob/main/LICENSE)
