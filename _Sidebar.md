@@ -70,6 +70,7 @@
   - [[Hooks|Pact-Hooks]]
   - [[Middleware|Pact-Middleware]]
   - [[OAuth|Pact-OAuth]]
+  - [[Passkeys|Pact-Passkeys]]
   - [[Roadmap|Pact-Roadmap]]
   - [[Security|Pact-Security]]
   - [[Sessions|Pact-Sessions]]
