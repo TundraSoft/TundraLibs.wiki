@@ -69,6 +69,7 @@
   - [[Caching|Pact-Caching]]
   - [[Hooks|Pact-Hooks]]
   - [[Middleware|Pact-Middleware]]
+  - [[MultiTenantOAuth|Pact-MultiTenantOAuth]]
   - [[OAuth|Pact-OAuth]]
   - [[Passkeys|Pact-Passkeys]]
   - [[Roadmap|Pact-Roadmap]]

@@ -42,17 +42,18 @@ or better-auth. All cryptography is delegated to
 
 ## Documentation
 
-| Topic                                       | Description                                                                |
-| ------------------------------------------- | -------------------------------------------------------------------------- |
-| [Hooks](Pact-Hooks)                 | The storage seam — stored shapes, every hook, what each feature needs      |
-| [Storage](Pact-Storage)             | A suggested table structure covering every pact capability                 |
-| [Sessions](Pact-Sessions)           | Opaque vs JWT, refresh rotation, reuse detection, cache-only mode          |
-| [OAuth](Pact-OAuth)                 | Provider presets, PKCE/state/nonce, JIT provisioning, id_token policy      |
-| [Caching](Pact-Caching)             | Opt-in caches, the instance name, TTLs, invalidation                       |
-| [Security](Pact-Security)           | The error contract, enumeration resistance, bound principals, threat notes |
-| [Middleware](Pact-Middleware) | express / fastify / oak / hono adapters and the neutral core               |
-| [Passkeys](Pact-Passkeys)           | WebAuthn registration and login, usernameless sign-in, clone detection     |
-| [Roadmap](Pact-Roadmap)             | Known limitations and planned work                                         |
+| Topic                                               | Description                                                                                      |
+| --------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| [Hooks](Pact-Hooks)                         | The storage seam — stored shapes, every hook, what each feature needs                            |
+| [Storage](Pact-Storage)                     | A suggested table structure covering every pact capability                                       |
+| [Sessions](Pact-Sessions)                   | Opaque vs JWT, refresh rotation, reuse detection, cache-only mode                                |
+| [OAuth](Pact-OAuth)                         | Provider presets, PKCE/state/nonce, JIT provisioning, id_token policy                            |
+| [Multi-tenant OAuth](Pact-MultiTenantOAuth) | Per-tenant IdPs registered at runtime: `updateOAuth`/`removeOAuth`, propagation across instances |
+| [Caching](Pact-Caching)                     | Opt-in caches, the instance name, TTLs, invalidation                                             |
+| [Security](Pact-Security)                   | The error contract, enumeration resistance, bound principals, threat notes                       |
+| [Middleware](Pact-Middleware)         | express / fastify / oak / hono adapters and the neutral core                                     |
+| [Passkeys](Pact-Passkeys)                   | WebAuthn registration and login, usernameless sign-in, clone detection                           |
+| [Roadmap](Pact-Roadmap)                     | Known limitations and planned work                                                               |
 
 ## Installation
 
