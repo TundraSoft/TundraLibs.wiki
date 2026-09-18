@@ -273,7 +273,7 @@ carrying its own `params` shape. Drivers `switch (action.sql)` and use
 > unmatched local document still comes through with an empty array for
 > the join alias. `RIGHT` is **not** emulated by reversing collections
 > and `FULL` does **not** throw — both silently behave like `LEFT`. See
-> the [Compatibility Matrix](https://github.com/TundraSoft/TundraLibs/blob/main/packages/oql/docs/Compatibility.md#joins) for the
+> the [Compatibility Matrix](OQL-Compatibility#joins) for the
 > full breakdown before relying on join `type` on Mongo.
 
 **Pipeline-ordering guarantees:**
@@ -728,7 +728,7 @@ OQL translators aim for cross-database compatibility, but some features have dia
 
 For comprehensive dialect differences, feature support matrices, and edge cases, see:
 
-📖 **[Database Compatibility Matrix](https://github.com/TundraSoft/TundraLibs/blob/main/packages/oql/docs/Compatibility.md)**
+📖 **[Database Compatibility Matrix](OQL-Compatibility)**
 
 This reference covers:
 
@@ -743,7 +743,7 @@ This reference covers:
 
 - [Type System](OQL-Types) - Query type definitions
 - [Validators](OQL-Asserts) - Runtime validation
-- [Compatibility](https://github.com/TundraSoft/TundraLibs/blob/main/packages/oql/docs/Compatibility.md) - Feature compatibility matrix
+- [Compatibility](OQL-Compatibility) - Feature compatibility matrix
 
 ---
 

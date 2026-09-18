@@ -43,13 +43,13 @@ imports `@tundralibs/utils` (base error and event classes) and
 
 ## Modules
 
-| Module     | Description                                             | Documentation                                            |
-| ---------- | ------------------------------------------------------- | -------------------------------------------------------- |
-| `Cronus`   | The scheduler — jobs, ticker, events, run-now           | This page                                                |
-| Schedules  | Cron expression syntax and matching semantics           | [Cronus-Schedule-Syntax](Cronus-Schedule-Syntax) |
-| Jobs       | Job lifecycle, overlap prevention, events               | [Cronus-Jobs](Cronus-Jobs)                       |
-| `./errors` | `CronusError` plus `InvalidScheduleError` etc.          | [Cronus-Errors](Cronus-Errors)                 |
-| `./types`  | `CronusJobInfo`, `CronusRunContext`, `ParsedSchedule` … | —                                                        |
+| Module     | Description                                             | Documentation                                                                                  |
+| ---------- | ------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `Cronus`   | The scheduler — jobs, ticker, events, run-now           | This page                                                                                      |
+| Schedules  | Cron expression syntax and matching semantics           | [Cronus-Schedule-Syntax](https://github.com/TundraSoft/TundraLibs/wiki/Cronus-Schedule-Syntax) |
+| Jobs       | Job lifecycle, overlap prevention, events               | [Cronus-Jobs](https://github.com/TundraSoft/TundraLibs/wiki/Cronus-Jobs)                       |
+| `./errors` | `CronusError` plus `InvalidScheduleError` etc.          | [Cronus-Errors](https://github.com/TundraSoft/TundraLibs/wiki/Cronus-Errors)                   |
+| `./types`  | `CronusJobInfo`, `CronusRunContext`, `ParsedSchedule` … | —                                                                                              |
 
 ## Installation
 
@@ -123,11 +123,11 @@ const cron = new Cronus({ unref: true });
 
 ## Related Documentation
 
-- [Cronus-Schedule-Syntax](Cronus-Schedule-Syntax) - Cron
+- [Cronus-Schedule-Syntax](https://github.com/TundraSoft/TundraLibs/wiki/Cronus-Schedule-Syntax) - Cron
   expression fields, names, steps, and POSIX matching semantics
-- [Cronus-Jobs](Cronus-Jobs) - Job lifecycle, overlap
+- [Cronus-Jobs](https://github.com/TundraSoft/TundraLibs/wiki/Cronus-Jobs) - Job lifecycle, overlap
   prevention, run-once/run-now, and the event surface
-- [Cronus-Errors](Cronus-Errors) - The typed error hierarchy
+- [Cronus-Errors](https://github.com/TundraSoft/TundraLibs/wiki/Cronus-Errors) - The typed error hierarchy
 
 ## License
 

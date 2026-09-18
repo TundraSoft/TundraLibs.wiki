@@ -149,7 +149,7 @@ for its own grammar gaps, for example:
 written for a human and usually names the workaround inline. The full
 per-dialect picture, including the cases OQL degrades silently instead of
 throwing, is in the
-[compatibility matrix](https://github.com/TundraSoft/TundraLibs/blob/main/packages/oql/docs/Compatibility.md).
+[compatibility matrix](OQL-Compatibility).
 
 **Note:** MongoDB also reuses this code for one non-capability failure — an
 `UPSERT` row missing a concrete value for a conflict key. That is bad data,
@@ -475,7 +475,7 @@ JSON.stringify(err); // log-friendly structured payload (via toJSON)
   most of these conditions first, throwing `TypeError`.
 - [Translator](OQL-Translator) — the layer every code on
   this page is thrown from.
-- [Compatibility](https://github.com/TundraSoft/TundraLibs/blob/main/packages/oql/docs/Compatibility.md) — per-dialect feature support;
+- [Compatibility](OQL-Compatibility) — per-dialect feature support;
   the reference for `DIALECT_UNSUPPORTED`.
 
 ---

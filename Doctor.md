@@ -210,7 +210,7 @@ whichever scope its first resolution happens to carry, and that
 scope's instance stays captive in the singleton for its whole
 lifetime. SCOPED resolutions themselves always require a scope —
 asking for a SCOPED vial without one throws
-[`ScopeRequiredError`](Doctor-Errors#scoperequirederror).
+[`ScopeRequiredError`](https://github.com/TundraSoft/TundraLibs/wiki/Doctor-Errors#scoperequirederror).
 
 ## Scopes and the ambient operation scope
 
@@ -357,7 +357,7 @@ Two caveats, both by design:
   when you are done — the scope a `Doctor.resolve(Handler, scope)`
   operation carries, not an ambient per-request context.
 
-Full API in [stock](Doctor-Stock).
+Full API in [stock](https://github.com/TundraSoft/TundraLibs/wiki/Doctor-Stock).
 
 ## Multi-container: `createContainer` + `setContainerProvider`
 
@@ -386,21 +386,21 @@ console.log(new Greeter().name); // 'global-value' — a bare `new` never sees a
 Full API, the async-host bridge (`setContainerProvider`), and the
 constraints above (`@Vial` always registers to the global; a bare `new`
 never sees a child; `resolve()`'s factory lookup never reads through to the
-parent) in [containers](Doctor-Container).
+parent) in [containers](https://github.com/TundraSoft/TundraLibs/wiki/Doctor-Container).
 
 ## Modules
 
-| Module                                     | Description                                                  | Documentation                                |
-| ------------------------------------------ | ------------------------------------------------------------ | -------------------------------------------- |
-| `Doctor`                                   | Process-wide injector (register, dispense, resolve, checkup) | This page                                    |
-| `inject`                                   | Resolve by label, by class, or — untyped — by name           | [Doctor-Inject](Doctor-Inject)       |
-| `stock`                                    | Typed labels for ready-made values and labelled factories    | [Doctor-Stock](Doctor-Stock)         |
-| `@Vial`                                    | Class decorator — registers the class                        | [Doctor-Vial](Doctor-Vial)           |
-| `createContainer` / `setContainerProvider` | Child containers + async-host bridging                       | [Doctor-Container](Doctor-Container) |
-| `./decorators`                             | `Vial` decorator (same export as root, narrower import)      | [Doctor-Vial](Doctor-Vial)           |
-| `./errors`                                 | `DoctorError`, `UnregisteredVialError`, ...                  | [Doctor-Errors](Doctor-Errors)     |
-| `./types`                                  | `Vial`, `VialModes`, `VialOptions`, `Label`, `StockOptions`  | —                                            |
-| `./examples`                               | The runnable order-service example                           | [examples/](https://github.com/TundraSoft/TundraLibs/tree/main/packages/doctor/examples/order-service)         |
+| Module                                     | Description                                                  | Documentation                                                                                          |
+| ------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ |
+| `Doctor`                                   | Process-wide injector (register, dispense, resolve, checkup) | This page                                                                                              |
+| `inject`                                   | Resolve by label, by class, or — untyped — by name           | [Doctor-Inject](https://github.com/TundraSoft/TundraLibs/wiki/Doctor-Inject)                           |
+| `stock`                                    | Typed labels for ready-made values and labelled factories    | [Doctor-Stock](https://github.com/TundraSoft/TundraLibs/wiki/Doctor-Stock)                             |
+| `@Vial`                                    | Class decorator — registers the class                        | [Doctor-Vial](https://github.com/TundraSoft/TundraLibs/wiki/Doctor-Vial)                               |
+| `createContainer` / `setContainerProvider` | Child containers + async-host bridging                       | [Doctor-Container](https://github.com/TundraSoft/TundraLibs/wiki/Doctor-Container)                     |
+| `./decorators`                             | `Vial` decorator (same export as root, narrower import)      | [Doctor-Vial](https://github.com/TundraSoft/TundraLibs/wiki/Doctor-Vial)                               |
+| `./errors`                                 | `DoctorError`, `UnregisteredVialError`, ...                  | [Doctor-Errors](https://github.com/TundraSoft/TundraLibs/wiki/Doctor-Errors)                           |
+| `./types`                                  | `Vial`, `VialModes`, `VialOptions`, `Label`, `StockOptions`  | —                                                                                                      |
+| `./examples`                               | The runnable order-service example                           | [examples/](https://github.com/TundraSoft/TundraLibs/tree/main/packages/doctor/examples/order-service) |
 
 ## Example
 
@@ -420,11 +420,11 @@ node --import tsx packages/doctor/examples/order-service/main.ts
 
 ## Related Documentation
 
-- [inject](Doctor-Inject) — resolve by label, by class, or untyped by name
-- [stock](Doctor-Stock) — typed labels for ready-made values and labelled factories
-- [@Vial](Doctor-Vial) — registration decorator
-- [containers](Doctor-Container) — child containers + async-host bridging
-- [Errors](Doctor-Errors) — error classes and matching strategies
+- [inject](https://github.com/TundraSoft/TundraLibs/wiki/Doctor-Inject) — resolve by label, by class, or untyped by name
+- [stock](https://github.com/TundraSoft/TundraLibs/wiki/Doctor-Stock) — typed labels for ready-made values and labelled factories
+- [@Vial](https://github.com/TundraSoft/TundraLibs/wiki/Doctor-Vial) — registration decorator
+- [containers](https://github.com/TundraSoft/TundraLibs/wiki/Doctor-Container) — child containers + async-host bridging
+- [Errors](https://github.com/TundraSoft/TundraLibs/wiki/Doctor-Errors) — error classes and matching strategies
 - [order-service example](https://github.com/TundraSoft/TundraLibs/tree/main/packages/doctor/examples/order-service) — every idea above in one runnable app
 
 ## License

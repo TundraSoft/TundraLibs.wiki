@@ -28,15 +28,15 @@ so it runs unchanged on Workers and in the browser; wiring the
 
 ## Modules
 
-| Module      | Description                                              | Documentation                                    |
-| ----------- | -------------------------------------------------------- | ------------------------------------------------ |
-| `MetroMan`  | Registry — create, store, and bulk-collect metrics       | This page                                        |
-| `Counter`   | Monotonic counter (values only increase)                 | [MetroMan-Counter](MetroMan-Counter)     |
-| `Gauge`     | Up/down value (set, inc, dec)                            | [MetroMan-Gauge](MetroMan-Gauge)         |
-| `Histogram` | Bucketed distribution                                    | [MetroMan-Histogram](MetroMan-Histogram) |
-| `Summary`   | Quantile-based distribution over a sliding window        | [MetroMan-Summary](MetroMan-Summary)     |
-| `./errors`  | `MetroManError` plus `InvalidMetricOptionsError` etc.    | [MetroMan-Errors](MetroMan-Errors)       |
-| `./types`   | `MetricOptions`, `MetricOutput`, per-metric option types | —                                                |
+| Module      | Description                                              | Documentation                                                                          |
+| ----------- | -------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| `MetroMan`  | Registry — create, store, and bulk-collect metrics       | This page                                                                              |
+| `Counter`   | Monotonic counter (values only increase)                 | [MetroMan-Counter](https://github.com/TundraSoft/TundraLibs/wiki/MetroMan-Counter)     |
+| `Gauge`     | Up/down value (set, inc, dec)                            | [MetroMan-Gauge](https://github.com/TundraSoft/TundraLibs/wiki/MetroMan-Gauge)         |
+| `Histogram` | Bucketed distribution                                    | [MetroMan-Histogram](https://github.com/TundraSoft/TundraLibs/wiki/MetroMan-Histogram) |
+| `Summary`   | Quantile-based distribution over a sliding window        | [MetroMan-Summary](https://github.com/TundraSoft/TundraLibs/wiki/MetroMan-Summary)     |
+| `./errors`  | `MetroManError` plus `InvalidMetricOptionsError` etc.    | [MetroMan-Errors](https://github.com/TundraSoft/TundraLibs/wiki/MetroMan-Errors)       |
+| `./types`   | `MetricOptions`, `MetricOutput`, per-metric option types | —                                                                                      |
 
 ## Installation
 
@@ -197,20 +197,20 @@ Construct an empty registry.
 
 ### `counter(options) → Counter`
 
-Create a [Counter](MetroMan-Counter) and register it under
+Create a [Counter](https://github.com/TundraSoft/TundraLibs/wiki/MetroMan-Counter) and register it under
 `options.name`.
 
 ### `gauge(options) → Gauge`
 
-Create a [Gauge](MetroMan-Gauge) and register it.
+Create a [Gauge](https://github.com/TundraSoft/TundraLibs/wiki/MetroMan-Gauge) and register it.
 
 ### `histogram(options) → Histogram`
 
-Create a [Histogram](MetroMan-Histogram) and register it.
+Create a [Histogram](https://github.com/TundraSoft/TundraLibs/wiki/MetroMan-Histogram) and register it.
 
 ### `summary(options) → Summary`
 
-Create a [Summary](MetroMan-Summary) and register it.
+Create a [Summary](https://github.com/TundraSoft/TundraLibs/wiki/MetroMan-Summary) and register it.
 
 ### `register(...instances) → void`
 
@@ -304,16 +304,16 @@ scrapers reject.
 
 ## Related Documentation
 
-- [Counter](MetroMan-Counter) — monotonic counter
-- [Gauge](MetroMan-Gauge) — up/down value
-- [Histogram](MetroMan-Histogram) — bucketed distribution
-- [Summary](MetroMan-Summary) — quantile distribution with sliding window
-- [Errors](MetroMan-Errors) — error classes and matching strategies
-- [`@tundralibs/slogger`](Slogger) /
-  [`@tundralibs/tracer`](Tracer) — the sibling observability
+- [Counter](https://github.com/TundraSoft/TundraLibs/wiki/MetroMan-Counter) — monotonic counter
+- [Gauge](https://github.com/TundraSoft/TundraLibs/wiki/MetroMan-Gauge) — up/down value
+- [Histogram](https://github.com/TundraSoft/TundraLibs/wiki/MetroMan-Histogram) — bucketed distribution
+- [Summary](https://github.com/TundraSoft/TundraLibs/wiki/MetroMan-Summary) — quantile distribution with sliding window
+- [Errors](https://github.com/TundraSoft/TundraLibs/wiki/MetroMan-Errors) — error classes and matching strategies
+- [`@tundralibs/slogger`](https://github.com/TundraSoft/TundraLibs/wiki/Slogger) /
+  [`@tundralibs/tracer`](https://github.com/TundraSoft/TundraLibs/wiki/Tracer) — the sibling observability
   pillars (logs / traces); event-emitting packages feed all three from the
   same seam — see drivers'
-  [Observability](drivers#observability) section for the shape
+  [Observability](https://github.com/TundraSoft/TundraLibs/wiki/drivers#observability) section for the shape
 
 ## License
 

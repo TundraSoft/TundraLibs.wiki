@@ -16,16 +16,16 @@ The Crypt package provides battle-tested cryptographic operations using the nati
 
 ## Modules
 
-| Module                                       | Description                                                  | Documentation                          |
-| -------------------------------------------- | ------------------------------------------------------------ | -------------------------------------- |
-| [Digest](https://github.com/TundraSoft/TundraLibs/blob/main/packages/crypt/digest/Crypt-Digest.md)             | Hashing (SHA-1/256/384/512) + PBKDF2 password storage        | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/crypt/digest/Crypt-Digest.md)         |
-| [Encrypt](https://github.com/TundraSoft/TundraLibs/blob/main/packages/crypt/encrypt/Crypt-Encrypt.md)          | AES/RSA encryption                                           | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/crypt/encrypt/Crypt-Encrypt.md)       |
-| [Sign](https://github.com/TundraSoft/TundraLibs/blob/main/packages/crypt/sign/Crypt-Sign.md)                   | HMAC, RSA, ECDSA and Ed25519 digital signatures              | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/crypt/sign/Crypt-Sign.md)             |
-| [Generators](https://github.com/TundraSoft/TundraLibs/blob/main/packages/crypt/generators/Crypt-Generators.md) | Key pairs, key derivation (PBKDF2, HKDF), secrets, BIP39     | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/crypt/generators/Crypt-Generators.md) |
-| [JWT](https://github.com/TundraSoft/TundraLibs/blob/main/packages/crypt/JWT/Crypt-JWT.md)                      | JSON Web Token creation and verification (HS/RS/PS/ES/EdDSA) | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/crypt/JWT/Crypt-JWT.md)               |
-| [JWT Errors](https://github.com/TundraSoft/TundraLibs/blob/main/packages/crypt/JWT/errors/Crypt-JWT-Errors.md) | `JWTError` and its 12 stable error codes                     | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/crypt/JWT/errors/Crypt-JWT-Errors.md) |
-| [OTP](https://github.com/TundraSoft/TundraLibs/blob/main/packages/crypt/OTP/Crypt-OTP.md)                      | Time-based and HMAC-based one-time passwords                 | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/crypt/OTP/Crypt-OTP.md)               |
-| [CBOR](https://github.com/TundraSoft/TundraLibs/blob/main/packages/crypt/cbor/Crypt-CBOR.md)                   | Minimal CBOR decoder + COSE-key → JWK (WebAuthn)             | [Docs](https://github.com/TundraSoft/TundraLibs/blob/main/packages/crypt/cbor/Crypt-CBOR.md)             |
+| Module                                                                       | Description                                                  | Documentation                                                          |
+| ---------------------------------------------------------------------------- | ------------------------------------------------------------ | ---------------------------------------------------------------------- |
+| [Digest](https://github.com/TundraSoft/TundraLibs/wiki/Crypt-Digest)         | Hashing (SHA-1/256/384/512) + PBKDF2 password storage        | [Docs](https://github.com/TundraSoft/TundraLibs/wiki/Crypt-Digest)     |
+| [Encrypt](https://github.com/TundraSoft/TundraLibs/wiki/Crypt-Encrypt)       | AES/RSA encryption                                           | [Docs](https://github.com/TundraSoft/TundraLibs/wiki/Crypt-Encrypt)    |
+| [Sign](https://github.com/TundraSoft/TundraLibs/wiki/Crypt-Sign)             | HMAC, RSA, ECDSA and Ed25519 digital signatures              | [Docs](https://github.com/TundraSoft/TundraLibs/wiki/Crypt-Sign)       |
+| [Generators](https://github.com/TundraSoft/TundraLibs/wiki/Crypt-Generators) | Key pairs, key derivation (PBKDF2, HKDF), secrets, BIP39     | [Docs](https://github.com/TundraSoft/TundraLibs/wiki/Crypt-Generators) |
+| [JWT](https://github.com/TundraSoft/TundraLibs/wiki/Crypt-JWT)               | JSON Web Token creation and verification (HS/RS/PS/ES/EdDSA) | [Docs](https://github.com/TundraSoft/TundraLibs/wiki/Crypt-JWT)        |
+| [JWT Errors](https://github.com/TundraSoft/TundraLibs/wiki/Crypt-JWT-Errors) | `JWTError` and its 12 stable error codes                     | [Docs](https://github.com/TundraSoft/TundraLibs/wiki/Crypt-JWT-Errors) |
+| [OTP](https://github.com/TundraSoft/TundraLibs/wiki/Crypt-OTP)               | Time-based and HMAC-based one-time passwords                 | [Docs](https://github.com/TundraSoft/TundraLibs/wiki/Crypt-OTP)        |
+| [CBOR](https://github.com/TundraSoft/TundraLibs/wiki/Crypt-CBOR)             | Minimal CBOR decoder + COSE-key → JWK (WebAuthn)             | [Docs](https://github.com/TundraSoft/TundraLibs/wiki/Crypt-CBOR)       |
 
 ## Installation
 
