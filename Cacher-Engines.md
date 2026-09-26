@@ -18,11 +18,12 @@ Built-in cache engine implementations for the Cacher package.
 
 The `@tundralibs/cacher/engines` module re-exports all built-in cache engine classes and their option types. You can import individual engines directly rather than going through the `Cacher` manager.
 
-| Engine                                       | Identifier    | External dependency | Description                        |
-| -------------------------------------------- | ------------- | ------------------- | ---------------------------------- |
-| [`MemoryCacher`](Cacher-Memory)    | `'MEMORY'`    | None                | In-process memory cache            |
-| [`RedisCacher`](Cacher-Redis)       | `'REDIS'`     | Redis server        | Redis-backed distributed cache     |
-| [`MemCacher`](Cacher-Memcached) | `'MEMCACHED'` | Memcached server    | Memcached-backed distributed cache |
+| Engine                                              | Identifier     | External dependency | Description                        |
+| --------------------------------------------------- | -------------- | ------------------- | ---------------------------------- |
+| [`MemoryCacher`](Cacher-Memory)           | `'MEMORY'`     | None                | In-process memory cache            |
+| [`RedisCacher`](Cacher-Redis)              | `'REDIS'`      | Redis server        | Redis-backed distributed cache     |
+| [`MemCacher`](Cacher-Memcached)        | `'MEMCACHED'`  | Memcached server    | Memcached-backed distributed cache |
+| [`WorkersKVCacher`](Cacher-WorkersKV) | `'WORKERS_KV'` | Workers KV binding  | Cloudflare Workers KV cache        |
 
 ## Installation
 
@@ -151,10 +152,11 @@ await cache.delete('user:1');
 
 Removes all entries in this instance's namespace. The mechanism is
 backend-specific — Memory and Redis delete outright (Redis via `KEYS` +
-`DEL`, not `SCAN`-based), Memcached bumps a version counter instead of
-deleting — see each engine's own doc for the tradeoffs:
+`DEL`, not `SCAN`-based), Memcached and Workers KV switch to a new
+version instead of deleting — see each engine's own doc for the tradeoffs:
 [Cacher-Redis.md#notes](Cacher-Redis#notes),
-[Cacher-Memcached.md#notes](Cacher-Memcached#notes).
+[Cacher-Memcached.md#notes](Cacher-Memcached#notes),
+[Cacher-WorkersKV.md#notes](Cacher-WorkersKV#notes).
 
 ```typescript
 import { MemoryCacher } from '@tundralibs/cacher/engines';
@@ -190,20 +192,23 @@ await cache.finalize();
 
 ## Engine Comparison
 
-| Capability               | Memory | Redis | Memcached |
-| ------------------------ | :----: | :---: | :-------: |
-| No external dependencies |   ✅   |  ❌   |    ❌     |
-| Shared across processes  |   ❌   |  ✅   |    ✅     |
-| TLS / SSL support        |   ❌   |  ✅   |    ✅     |
-| Sliding (window) expiry  |   ✅   |  ✅   |    ✅     |
-| Per-entry custom TTL     |   ✅   |  ✅   |    ✅     |
-| Namespace isolation      |   ✅   |  ✅   |    ✅     |
+| Capability               | Memory | Redis | Memcached | Workers KV |
+| ------------------------ | :----: | :---: | :-------: | :--------: |
+| No external dependencies |   ✅   |  ❌   |    ❌     |     ✅     |
+| Shared across processes  |   ❌   |  ✅   |    ✅     |     ✅     |
+| TLS / SSL support        |   ❌   |  ✅   |    ✅     |    n/a     |
+| Sliding (window) expiry  |   ✅   |  ✅   |    ✅     |     ❌     |
+| Per-entry custom TTL     |   ✅   |  ✅   |    ✅     |    ✅\*    |
+| Namespace isolation      |   ✅   |  ✅   |    ✅     |     ✅     |
+
+\* Workers KV accepts `0` (no expiry) or at least 60 seconds.
 
 ## Detailed Documentation
 
 - [MemoryCacher](Cacher-Memory) — In-process cache, no dependencies
 - [RedisCacher](Cacher-Redis) — Redis-backed cache with TLS support
 - [MemCacher](Cacher-Memcached) — Memcached-backed cache with TLS support
+- [WorkersKVCacher](Cacher-WorkersKV) — Cloudflare Workers KV cache, Workers only
 
 ---
 

@@ -13,6 +13,7 @@
   - [[Memcached|Cacher-Memcached]]
   - [[Memory|Cacher-Memory]]
   - [[Redis|Cacher-Redis]]
+  - [[WorkersKV|Cacher-WorkersKV]]
 - [[compat]]
   - [[Bench|Compat-Bench]]
   - [[Cli|Compat-Cli]]
