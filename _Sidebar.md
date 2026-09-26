@@ -118,6 +118,7 @@
   - [[Security|Pact-Security]]
   - [[Sessions|Pact-Sessions]]
   - [[Storage|Pact-Storage]]
+  - [[Tenants|Pact-Tenants]]
 - [[RadRouter]]
   - [[API|RadRouter-API]]
   - [[Patterns|RadRouter-Patterns]]
