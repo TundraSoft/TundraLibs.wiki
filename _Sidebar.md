@@ -105,6 +105,7 @@
   - [[Scoping|NORM-Scoping]]
   - [[Security|NORM-Security]]
   - [[Temporal|NORM-Temporal]]
+  - [[Upgrading|NORM-Upgrading]]
 - [[OQL]]
   - [[Asserts|OQL-Asserts]]
   - [[Compatibility|OQL-Compatibility]]

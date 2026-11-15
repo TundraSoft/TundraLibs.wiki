@@ -140,6 +140,8 @@ every rule above. The open-end marker has one rule of its own: give
 - [Querying](NORM-Querying): filter values on date and time columns.
 - [Temporal tables](NORM-Temporal) and [Audit tables](NORM-Audit):
   the period columns and `@AsOf`.
+- [Upgrade notes](NORM-Upgrading): what changed for rows and code
+  written against an earlier version.
 
 ---
 
