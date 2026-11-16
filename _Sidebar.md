@@ -112,6 +112,7 @@
   - [[Errors|OQL-Errors]]
   - [[Translator|OQL-Translator]]
   - [[Types|OQL-Types]]
+  - [[Upgrading|OQL-Upgrading]]
 - [[Pact]]
   - [[Caching|Pact-Caching]]
   - [[Hooks|Pact-Hooks]]
