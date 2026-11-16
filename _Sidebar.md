@@ -67,6 +67,7 @@
   - [[SQLEngine|Drivers-SQLEngine]]
   - [[SQLite|Drivers-SQLite]]
   - [[Turso|Drivers-Turso]]
+  - [[Upgrading|Drivers-Upgrading]]
 - [[Guardian]]
   - [[Documentation|Guardian-Documentation]]
   - [[Errors|Guardian-Errors]]
