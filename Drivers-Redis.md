@@ -14,10 +14,10 @@ runs on Deno, Bun, and Node.
   servers
 - Logical database selection (`SELECT N`)
 - Strings: `get` / `set` (with `EX`/`PX`/`NX`/`XX`/`KEEPTTL`) /
-  `mset` / `mget` / `incr` / `incrBy` / `decr` / `decrBy` / `append` /
-  `strlen`
-- Keys: `del` / `exists` / `expire` / `pexpire` / `ttl` / `persist` /
-  `type` / `rename` / `keys` / `scan`
+  `getex` (with `EX`/`PX`; Redis 6.2+ / Valkey 7+) / `mset` / `mget` /
+  `incr` / `incrBy` / `decr` / `decrBy` / `append` / `strlen`
+- Keys: `del` / `unlink` (Redis 4+) / `exists` / `expire` / `pexpire` /
+  `ttl` / `persist` / `type` / `rename` / `keys` / `scan`
 - Hashes: `hset` / `hget` / `hmget` / `hgetAll` / `hdel` / `hexists` /
   `hlen` / `hkeys` / `hvals` / `hincrBy`
 - Lists: `lpush` / `rpush` / `lpop` / `rpop` / `lrange` / `llen`
@@ -25,6 +25,7 @@ runs on Deno, Bun, and Node.
 - Sorted sets: `zadd` / `zrem` / `zrange` / `zscore` / `zcard`
 - Server / pub-sub: `info` / `select` / `flushDb` / `flushAll` /
   `dbsize` / `echo` / `publish`
+- Scripting: `eval` (see [Scripting](#scripting))
 - Transactions: `multi` (see [Transactions](#transactions))
 - TLS / SSL support
 - Pool integration — each pooled resource is a `RedisConnection`
@@ -57,21 +58,27 @@ await redis.disconnect();
   receive buffer (each pool resource is one of these).
 - `RedisEngineOptions` (type) — the constructor options shape (see
   [Configuration](#configuration)).
+- `RespValue` (type) — a parsed reply, as `eval` and `multi` return it:
+  branch on `kind` (`'integer'`, `'bulk'`, `'array'`, …) and read `value`.
+- `RespError` — the error carried by a `RespValue` of kind `'error'`, with
+  the reply's first token on `prefix`.
 
 ## Configuration
 
 Extends [`EngineOptions`](Drivers-BaseEngine#configuration).
 
-| Option          | Type                | Default | Notes                                                                                                                                                                                                             |
-| --------------- | ------------------- | ------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `host`          | `string`            | —       | Required.                                                                                                                                                                                                         |
-| `port`          | `number`            | `6379`  |                                                                                                                                                                                                                   |
-| `username`      | `string`            | —       | Optional. Send only if Redis 6+ ACL is enabled.                                                                                                                                                                   |
-| `password`      | `string`            | —       | Optional.                                                                                                                                                                                                         |
-| `database`      | `number`            | `0`     | Logical DB index.                                                                                                                                                                                                 |
-| `maxBufferSize` | `number`            | `16`    | MiB. A reply larger than this throws `OPERATION_FAILED`; because the frame is left mid-stream, the connection is closed and destroyed (never recycled) so the leftover bytes can't be served to the next command. |
-| `ssl`           | `boolean` \| object | —       | `true`/`false` for defaults, or a [`TLSOptions`](Drivers-BaseEngine#configuration) object plus the engine-only `enforce` field below.                                                               |
-| `ssl.enforce`   | `boolean`           | `true`  | When `true`, any TLS failure throws. When `false`, Redis retries the connection in plaintext (cleartext credentials and data) and emits a `notice`.                                                               |
+| Option             | Type                | Default | Notes                                                                                                                                                                                                                     |
+| ------------------ | ------------------- | ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `host`             | `string`            | —       | Required.                                                                                                                                                                                                                 |
+| `port`             | `number`            | `6379`  |                                                                                                                                                                                                                           |
+| `username`         | `string`            | —       | Optional. Send only if Redis 6+ ACL is enabled.                                                                                                                                                                           |
+| `password`         | `string`            | —       | Optional.                                                                                                                                                                                                                 |
+| `database`         | `number`            | `0`     | Logical DB index.                                                                                                                                                                                                         |
+| `connectTimeoutMs` | `number`            | `10000` | Milliseconds to open one connection: TCP dial, TLS, and the protocol handshake and login together. Past it the attempt fails with `CONNECTION_FAILED` and its pool slot is freed. `0` waits indefinitely.                 |
+| `commandTimeoutMs` | `number`            | —       | Milliseconds a command may wait for its reply. Past it the command fails with `QUERY_TIMEOUT` and the connection is closed and destroyed, so a late reply is never read as the next command's. Unset or `0`: no deadline. |
+| `maxBufferSize`    | `number`            | `16`    | MiB. A reply larger than this throws `OPERATION_FAILED`; because the frame is left mid-stream, the connection is closed and destroyed (never recycled) so the leftover bytes can't be served to the next command.         |
+| `ssl`              | `boolean` \| object | —       | `true`/`false` for defaults, or a [`TLSOptions`](Drivers-BaseEngine#configuration) object plus the engine-only `enforce` field below.                                                                       |
+| `ssl.enforce`      | `boolean`           | `true`  | When `true`, any TLS failure throws. When `false`, Redis retries the connection in plaintext (cleartext credentials and data) and emits a `notice`.                                                                       |
 
 ## Connection health
 
@@ -109,6 +116,35 @@ server rejects it — out of range for its `databases` setting (16 by default),
 or cluster mode, which refuses `SELECT` outright — `select()` throws
 `OPERATION_FAILED` and the engine stays on the database it was already using;
 subsequent commands are unaffected.
+
+## Scripting
+
+`eval(script, keys, args)` runs a Lua script on the server in one round trip
+(`EVAL`). The script runs atomically, so a read-then-write on a key cannot
+interleave with another client.
+
+- **Signature:** `eval(script: string, keys?: readonly string[], args?: ReadonlyArray<string | number>): Promise<RespValue>`
+- **Parameters:** `keys` become the script's `KEYS`, `args` its `ARGV`.
+- **Returns:** the script's reply as a `RespValue`, unconverted.
+- **Throws:** `OPERATION_FAILED` when the script fails or Redis returns an
+  error reply.
+
+The script text is sent on every call; `EVALSHA` is not used.
+
+```typescript
+import { RedisEngine } from '@tundralibs/drivers/redis';
+
+const redis = new RedisEngine('cache', { host: 'localhost', port: 6379 });
+
+// Delete the key only while it still holds the value this caller wrote.
+const reply = await redis.eval(
+  "if redis.call('GET', KEYS[1]) == ARGV[1] " +
+    "then return redis.call('DEL', KEYS[1]) else return 0 end",
+  ['lock:report'],
+  ['owner-42'],
+);
+const deleted = reply.kind === 'integer' && reply.value === 1;
+```
 
 ## Transactions
 

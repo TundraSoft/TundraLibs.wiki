@@ -42,15 +42,16 @@ await engine.disconnect();
 
 Extends [`SQLEngineOptions`](Drivers-SQLEngine#configuration).
 
-| Option            | Type     | Default | Notes                                                                                      |
-| ----------------- | -------- | ------- | ------------------------------------------------------------------------------------------ |
-| `host`            | `string` | —       | Required.                                                                                  |
-| `port`            | `number` | `3306`  |                                                                                            |
-| `database`        | `string` | —       | Required.                                                                                  |
-| `username`        | `string` | —       | Required.                                                                                  |
-| `password`        | `string` | —       | Optional.                                                                                  |
-| `ssl`             | various  | —       | See [SSL/TLS](Drivers-BaseEngine#configuration).                             |
-| `applicationName` | `string` | `Name`  | Sent as the `program_name` connect attribute (`performance_schema.session_connect_attrs`). |
+| Option             | Type     | Default | Notes                                                                                                                                                                                             |
+| ------------------ | -------- | ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `host`             | `string` | —       | Required.                                                                                                                                                                                         |
+| `port`             | `number` | `3306`  |                                                                                                                                                                                                   |
+| `database`         | `string` | —       | Required.                                                                                                                                                                                         |
+| `username`         | `string` | —       | Required.                                                                                                                                                                                         |
+| `password`         | `string` | —       | Optional.                                                                                                                                                                                         |
+| `ssl`              | various  | —       | See [SSL/TLS](Drivers-BaseEngine#configuration).                                                                                                                                    |
+| `connectTimeoutMs` | `number` | `10000` | Passed to the connector as `connectTimeout`, which bounds the dial, TLS, handshake, login and session setup together. Past it the attempt fails with `CONNECTION_FAILED`. `0` waits indefinitely. |
+| `applicationName`  | `string` | `Name`  | Sent as the `program_name` connect attribute (`performance_schema.session_connect_attrs`).                                                                                                        |
 
 ## Type round-trips
 

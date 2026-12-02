@@ -25,9 +25,11 @@ Memcached driver speaking the text protocol over plain TCP or Unix sockets.
 | Feature                                          | Bun | Deno | Node.js |
 | ------------------------------------------------ | --- | ---- | ------- |
 | `get` / `gets` (with CAS token)                  | ✅  | ✅   | ✅      |
+| `gat` (get and touch; memcached 1.5.3+)          | ✅  | ✅   | ✅      |
 | `set` / `add` / `replace` / `cas`                | ✅  | ✅   | ✅      |
 | `append` / `prepend`                             | ✅  | ✅   | ✅      |
 | `delete`                                         | ✅  | ✅   | ✅      |
+| `deleteIfCas` (CAS-guarded; memcached 1.6.10+)   | ✅  | ✅   | ✅      |
 | `incr` / `decr`                                  | ✅  | ✅   | ✅      |
 | `touch` (extend TTL without re-sending value)    | ✅  | ✅   | ✅      |
 | `flush` (with optional delay)                    | ✅  | ✅   | ✅      |
@@ -87,11 +89,13 @@ await cache.disconnect();
 `MemcachedEngineOptions` extends `EngineOptions`. The fields specific to this
 driver are:
 
-| Option          | Type     | Default | Description                                                                                                                               |
-| --------------- | -------- | ------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| `host`          | `string` | —       | **Required.** Hostname for TCP, or a path ending in `.sock` for Unix socket transport.                                                    |
-| `port`          | `number` | `11211` | TCP port. Ignored when `host` is a `.sock` path.                                                                                          |
-| `maxBufferSize` | `number` | `2`     | Maximum response buffer size in megabytes. A response exceeding this throws `OPERATION_FAILED` and the connection is dropped (see below). |
+| Option             | Type     | Default | Description                                                                                                                                                                                                                                                                                       |
+| ------------------ | -------- | ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `host`             | `string` | —       | **Required.** Hostname for TCP, or a path ending in `.sock` for Unix socket transport.                                                                                                                                                                                                            |
+| `port`             | `number` | `11211` | TCP port. Ignored when `host` is a `.sock` path.                                                                                                                                                                                                                                                  |
+| `connectTimeoutMs` | `number` | `10000` | Milliseconds to open one connection: TCP dial, TLS, and the protocol handshake and login together. Past it the attempt fails with `CONNECTION_FAILED` and its pool slot is freed. `0` waits indefinitely. Over plain TCP the dial is the whole attempt; with `ssl`, the TLS handshake counts too. |
+| `commandTimeoutMs` | `number` | —       | Milliseconds a command may wait for its reply. Past it the command fails with `QUERY_TIMEOUT` and the connection is closed and destroyed, so a late reply is never read as the next command's. Unset or `0`: no deadline.                                                                         |
+| `maxBufferSize`    | `number` | `2`     | Maximum response buffer size in megabytes. A response exceeding this throws `OPERATION_FAILED` and the connection is dropped (see below).                                                                                                                                                         |
 
 The constructor throws `EngineError` (`MISSING_CONFIG_VALUE`, meta
 `{ option: "host" }`) when `host` is not provided.
@@ -195,6 +199,19 @@ if (result) {
 }
 ```
 
+#### `gat(key: string, ttl: number): Promise<string | null>`
+
+Retrieve the value at `key` and set its expiry in the same round trip
+(memcached's `gat`, server 1.5.3 or later).
+
+**Parameters:**
+
+- `key` - Cache key.
+- `ttl` - New time-to-live in seconds. `0` means never expire; a negative
+  value clamps to 1 second.
+
+**Returns:** The stored value, or `null` if the key is missing / expired.
+
 ### Storage
 
 #### `set(key: string, value: string, ttl?: number): Promise<boolean>`
@@ -268,6 +285,32 @@ Prepend `value` to the existing value at `key`. The key must already exist.
 Delete `key` from the cache.
 
 **Returns:** `true` if the key was deleted, `false` if it did not exist.
+
+#### `deleteIfCas(key: string, casToken: string): Promise<boolean>`
+
+Delete `key` only if its CAS token still matches `casToken` (read it with
+`gets()`), in one round trip. Sent as the meta-protocol delete
+`md <key> C<casToken>`, which shares the connection with the classic
+commands; it needs memcached 1.6.10 or later.
+
+**Returns:** `true` if the key was deleted, `false` if it changed since the
+token was read or no longer exists.
+
+**Throws:** `EngineError` (`INVALID_CONFIG_VALUE`) if `key` or `casToken` is
+not protocol-safe; `EngineError` (`OPERATION_FAILED`) on any other reply,
+including an older server's.
+
+```typescript
+import { MemcachedEngine } from '@tundralibs/drivers/memcached';
+
+const cache = new MemcachedEngine('app-cache', { host: 'localhost' });
+
+// Remove the lock only while it still holds the value this caller saw.
+const lock = await cache.gets('lock:report');
+if (lock?.value === 'owner-42') {
+  await cache.deleteIfCas('lock:report', lock.cas);
+}
+```
 
 #### `touch(key: string, ttl: number): Promise<boolean>`
 
