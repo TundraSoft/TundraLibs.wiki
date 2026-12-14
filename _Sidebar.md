@@ -74,6 +74,7 @@
   - [[Examples|Guardian-Examples]]
   - [[Refinements|Guardian-Refinements]]
   - [[Schemas|Guardian-Schemas]]
+  - [[Upgrading|Guardian-Upgrading]]
   - [[Validators|Guardian-Validators]]
 - [[ID]]
   - [[Comparison|ID-Comparison]]
