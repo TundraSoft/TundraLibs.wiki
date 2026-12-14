@@ -187,4 +187,5 @@
   - [[Templatize|Utils-Templatize]]
   - [[Throttle|Utils-Throttle]]
   - [[Types|Utils-Types]]
+  - [[Upgrading|Utils-Upgrading]]
   - [[VariableReplacer|Utils-VariableReplacer]]
