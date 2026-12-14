@@ -121,7 +121,6 @@
   - [[MultiTenantOAuth|Pact-MultiTenantOAuth]]
   - [[OAuth|Pact-OAuth]]
   - [[Passkeys|Pact-Passkeys]]
-  - [[Roadmap|Pact-Roadmap]]
   - [[Security|Pact-Security]]
   - [[Sessions|Pact-Sessions]]
   - [[Storage|Pact-Storage]]
