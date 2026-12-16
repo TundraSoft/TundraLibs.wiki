@@ -817,7 +817,7 @@ export const TopLinks = Entity('top_links', {
 | `dbSchema`        | TABLE, VIEW | Database namespace (e.g. Postgres `public`). Named `dbSchema` because "schema" already means a named entity collection in norm.                                       |
 | `comment`         | all         | Documentation only: kept on the definition, never sent to the database.                                                                                               |
 | `defaultPageSize` | all         | Rows a limit-less `find()` fetches (default `10`). `0` means unbounded, and every such read emits a `warning` event.                                                  |
-| `cache`           | all         | Read-cache TTL in minutes (`0`/omitted = off; needs a `cache` config on `Norm`). See [Read caching](NORM-Caching).                                                 |
+| `cache`           | all         | Read-cache TTL in minutes, or `{ minutes, sliding }` (`0`/omitted = off; needs a `cache` config on `Norm`). See [Read caching](NORM-Caching).                      |
 | `temporal`        | TABLE       | Effective-dated [temporal table](NORM-Temporal): `insert` supersedes, all other writes throw. `replaceScheduled: true` lets an insert replace a scheduled version. |
 | `audit`           | TABLE       | Generate a versioned [audit replica](NORM-Audit): the table itself is unchanged; norm mirrors every write into it.                                                 |
 | `query`           | VIEW, QUERY | Required on read-only kinds. The stored OQL `SELECT`.                                                                                                                 |
