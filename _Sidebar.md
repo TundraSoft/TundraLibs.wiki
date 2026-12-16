@@ -43,6 +43,7 @@
   - [[Digest|Crypt-Digest]]
   - [[Encrypt|Crypt-Encrypt]]
   - [[Generators|Crypt-Generators]]
+  - [[JWE|Crypt-JWE]]
     - [[Errors|Crypt-JWT-Errors]]
   - [[JWT|Crypt-JWT]]
   - [[OTP|Crypt-OTP]]
