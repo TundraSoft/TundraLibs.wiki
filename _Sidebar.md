@@ -100,6 +100,7 @@
   - [[Audit|NORM-Audit]]
   - [[Caching|NORM-Caching]]
   - [[Dates|NORM-Dates]]
+  - [[Design|NORM-Design]]
   - [[Errors|NORM-Errors]]
   - [[Guide|NORM-Guide]]
   - [[Migrations|NORM-Migrations]]
